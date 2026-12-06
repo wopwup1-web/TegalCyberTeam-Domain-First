@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Sedang Dibuat</title>
+    <title>Tegal Cyber Team</title>
 
     <style>
         * {
@@ -13,29 +13,102 @@
             box-sizing: border-box;
         }
 
-        body {
-            background: #000;
-            color: #fff;
-            font-family: Arial, sans-serif;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-        }
 
-        .container {
-            padding: 20px;
-        }
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    isolation: isolate;
+}
 
-        .logo {
-            width: 115px;
-            height: 115px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 1px solid #252525;
-            margin-bottom: 28px;
-        }
+/* Abstract liquid background */
+body::before {
+    content: "";
+    position: fixed;
+    inset: -30%;
+    z-index: -2;
+
+    background:
+        radial-gradient(
+            ellipse at 20% 30%,
+            rgba(255,255,255,0.8) 0%,
+            transparent 25%
+        ),
+        radial-gradient(
+            ellipse at 80% 25%,
+            rgba(255,255,255,0.5) 0%,
+            transparent 22%
+        ),
+        radial-gradient(
+            ellipse at 60% 75%,
+            rgba(255,255,255,0.7) 0%,
+            transparent 27%
+        ),
+        radial-gradient(
+            ellipse at 30% 85%,
+            rgba(255,255,255,0.35) 0%,
+            transparent 20%
+        );
+
+    filter: blur(65px);
+    opacity: 0.65;
+    transform: rotate(-15deg);
+}
+
+/* Dark glass overlay */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: rgba(0,0,0,0.72);
+    backdrop-filter: blur(35px);
+    -webkit-backdrop-filter: blur(35px);
+}
+
+/* Logo glow */
+.logo-wrapper {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.logo-wrapper::before {
+    content: "";
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #00d9ff,
+        #7040ff,
+        #ff00aa,
+        #00d9ff
+    );
+    filter: blur(45px);
+    opacity: 0.65;
+    z-index: 0;
+}
+
+.logo {
+    position: relative;
+    z-index: 1;
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #333;
+}
+
 
         h2 {
             font-size: 21px;
@@ -81,7 +154,7 @@
 <body>
     <div class="container">
 
-        <img src="20210430_001848.jpg" alt="Logo" class="logo">
+        <img src="20210430_001848.jpg" alt="Logo" class="logo-wrapper">
 
         <h2>Website di Domain Ini Sedang Dibuat</h2>
 
