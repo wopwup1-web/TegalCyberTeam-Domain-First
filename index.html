@@ -1,194 +1,1118 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Tegal Cyber Team</title>
 
+    <meta
+        name="description"
+        content="Tegal Cyber Team sedang mempersiapkan sesuatu yang baru. Rayakan Natal bersama kami dan hitung mundur menuju 10 Januari 2027."
+    >
+
+    <meta name="theme-color" content="#071b16">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tegal Cyber Team — Christmas Countdown">
+    <meta
+        property="og:description"
+        content="Merry Christmas! Sesuatu yang baru sedang dipersiapkan oleh Tegal Cyber Team. Hitung mundur menuju 10 Januari 2027."
+    >
+    <meta property="og:site_name" content="Tegal Cyber Team">
+    <meta property="og:locale" content="id_ID">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary">
+    <meta
+        name="twitter:title"
+        content="Tegal Cyber Team — Christmas Countdown"
+    >
+    <meta
+        name="twitter:description"
+        content="Merry Christmas! Hitung mundur menuju 10 Januari 2027 bersama Tegal Cyber Team."
+    >
+
+    <!-- SEO -->
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Tegal Cyber Team">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
     <style>
+        :root {
+            --bg: #071b16;
+            --green: #103b2e;
+            --green-light: #1c5a42;
+            --red: #b8323c;
+            --gold: #e9c77b;
+            --cream: #fff8e9;
+            --muted: #a8b9ad;
+        }
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
-            background: #000;
-            color: #fff;
-            font-family: Arial, sans-serif;
             min-height: 100vh;
+            min-height: 100svh;
+
             display: flex;
-            justify-content: center;
             align-items: center;
+            justify-content: center;
+
+            padding: 36px 20px;
+
+            color: var(--cream);
+            background: var(--bg);
+
+            font-family: "DM Sans", sans-serif;
             text-align: center;
-            overflow: hidden;
-            position: relative;
+
+            overflow-x: hidden;
             isolation: isolate;
         }
 
-        /* Liquid monochrome background */
-        body::before {
-            content: "";
-            position: fixed;
-            inset: -30%;
-            z-index: -2;
-            background:
-                radial-gradient(ellipse at 20% 30%,
-                    rgba(255,255,255,.8), transparent 25%),
-                radial-gradient(ellipse at 80% 25%,
-                    rgba(255,255,255,.5), transparent 22%),
-                radial-gradient(ellipse at 60% 75%,
-                    rgba(255,255,255,.7), transparent 27%),
-                radial-gradient(ellipse at 30% 85%,
-                    rgba(255,255,255,.35), transparent 20%);
-            filter: blur(65px);
-            opacity: .65;
-            transform: rotate(-15deg);
-        }
-
-        body::after {
-            content: "";
+        /* Background */
+        .background {
             position: fixed;
             inset: 0;
-            z-index: -1;
-            background: rgba(0,0,0,.72);
-            backdrop-filter: blur(35px);
-            -webkit-backdrop-filter: blur(35px);
+            z-index: -3;
+
+            background:
+                radial-gradient(
+                    ellipse at 50% -10%,
+                    rgba(42, 111, 77, .36),
+                    transparent 55%
+                ),
+                radial-gradient(
+                    ellipse at 10% 90%,
+                    rgba(120, 29, 42, .22),
+                    transparent 45%
+                ),
+                linear-gradient(
+                    145deg,
+                    #061712,
+                    #0a211a 55%,
+                    #061510
+                );
         }
 
+        .background::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background-image:
+                radial-gradient(
+                    circle,
+                    rgba(233, 199, 123, .8) 1px,
+                    transparent 1.5px
+                );
+
+            background-size: 90px 90px;
+            opacity: .12;
+
+            mask-image: linear-gradient(
+                to bottom,
+                black,
+                transparent 75%
+            );
+        }
+
+        .background::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(0, 0, 0, .12),
+                    transparent 25%,
+                    transparent 75%,
+                    rgba(0, 0, 0, .12)
+                );
+        }
+
+        /* Snow canvas */
+        #snow {
+            position: fixed;
+            inset: 0;
+
+            width: 100%;
+            height: 100%;
+
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        /* Ambient lights */
+        .ambient {
+            position: fixed;
+            width: 400px;
+            height: 400px;
+
+            border-radius: 50%;
+            filter: blur(110px);
+
+            pointer-events: none;
+            z-index: -2;
+
+            opacity: .22;
+        }
+
+        .ambient-green {
+            background: #24744d;
+            top: -200px;
+            left: -150px;
+        }
+
+        .ambient-red {
+            background: #9f2435;
+            bottom: -250px;
+            right: -150px;
+        }
+
+        /* Main layout */
         .container {
             position: relative;
-            z-index: 1;
-            padding: 20px;
+            z-index: 2;
+
+            width: 100%;
+            max-width: 720px;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Christmas label */
+        .christmas-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+
+            padding: 9px 15px;
+
+            border: 1px solid rgba(233, 199, 123, .2);
+            border-radius: 999px;
+
+            background: rgba(255, 255, 255, .035);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+
+            color: var(--gold);
+
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+
+            animation: fade-up .8s ease both;
+        }
+
+        .christmas-label .star {
+            font-size: 13px;
+            animation: twinkle 2s ease-in-out infinite;
         }
 
         /* Logo */
         .logo-wrapper {
             position: relative;
-            display: inline-flex;
-            justify-content: center;
+
+            display: flex;
             align-items: center;
-            margin-bottom: 28px;
+            justify-content: center;
+
+            margin: 32px 0 24px;
+
+            animation: fade-up .9s .1s ease both;
         }
 
         .logo-wrapper::before {
             content: "";
+
             position: absolute;
-            width: 170px;
-            height: 170px;
+            width: 155px;
+            height: 155px;
+
             border-radius: 50%;
-            background: conic-gradient(
-                #fff,
-                #888,
-                #333,
-                #ddd,
-                #fff
-            );
-            filter: blur(45px);
-            opacity: .55;
-            z-index: -1;
+
+            background: rgba(233, 199, 123, .23);
+            filter: blur(38px);
+
+            animation: logo-glow 5s ease-in-out infinite;
         }
 
         .logo {
             position: relative;
-            width: 115px;
-            height: 115px;
-            border-radius: 50%;
+
+            width: 112px;
+            height: 112px;
+
             object-fit: cover;
-            border: 1px solid rgba(255,255,255,.25);
-            box-shadow: 0 0 30px rgba(255,255,255,.12);
+            border-radius: 50%;
+
+            border: 2px solid rgba(233, 199, 123, .65);
+
+            box-shadow:
+                0 0 0 7px rgba(233, 199, 123, .045),
+                0 0 40px rgba(233, 199, 123, .12);
         }
 
-        h2 {
-            font-size: 21px;
+        /* Typography */
+        .eyebrow {
+            color: var(--gold);
+
+            font-size: 11px;
+            font-weight: 700;
+
+            letter-spacing: 4px;
+            text-transform: uppercase;
+
+            margin-bottom: 13px;
+
+            animation: fade-up .9s .15s ease both;
+        }
+
+        h1 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(35px, 7vw, 60px);
             font-weight: 600;
-            margin-bottom: 10px;
+            line-height: 1.15;
+
+            letter-spacing: -1.8px;
+
+            color: var(--cream);
+
+            animation: fade-up .9s .2s ease both;
         }
 
-        p {
-            color: #888;
+        h1 span {
+            display: block;
+
+            color: var(--gold);
+            font-style: italic;
+
+            font-weight: 500;
+        }
+
+        .description {
+            max-width: 440px;
+
+            margin-top: 20px;
+
+            color: var(--muted);
+
             font-size: 14px;
-            line-height: 1.6;
+            line-height: 1.9;
+
+            animation: fade-up .9s .3s ease both;
+        }
+
+        /* Divider */
+        .divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+
+            width: 180px;
+            margin: 35px 0 30px;
+
+            color: var(--gold);
+            opacity: .65;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: "";
+            flex: 1;
+
+            height: 1px;
+
+            background: linear-gradient(
+                90deg,
+                transparent,
+                var(--gold)
+            );
+        }
+
+        .divider::after {
+            transform: rotate(180deg);
+        }
+
+        /* Countdown */
+        .countdown-heading {
+            color: var(--cream);
+
+            font-size: 12px;
+            font-weight: 600;
+
+            letter-spacing: 2px;
+            text-transform: uppercase;
+
+            margin-bottom: 22px;
+        }
+
+        .countdown {
+            width: 100%;
+
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+
+            perspective: 1000px;
+
+            animation: fade-up .9s .4s ease both;
+        }
+
+        .time-unit {
+            min-width: 0;
+        }
+
+        /* 3D flip card */
+        .time-card {
+            position: relative;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            height: 100px;
+
+            overflow: hidden;
+
+            border-radius: 12px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255, 255, 255, .075),
+                    rgba(255, 255, 255, .018)
+                );
+
+            border: 1px solid rgba(233, 199, 123, .16);
+
+            box-shadow:
+                0 12px 30px rgba(0, 0, 0, .18),
+                inset 0 1px 0 rgba(255, 255, 255, .04);
+
+            transform-style: preserve-3d;
+        }
+
+        /* Center split line */
+        .time-card::before {
+            content: "";
+
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+
+            height: 1px;
+
+            background: rgba(0, 0, 0, .35);
+
+            z-index: 2;
+        }
+
+        .time-card::after {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            background: linear-gradient(
+                180deg,
+                rgba(255, 255, 255, .025),
+                transparent 50%,
+                rgba(0, 0, 0, .12)
+            );
+
+            pointer-events: none;
+        }
+
+        .time-number {
+            display: block;
+
+            font-family: "DM Sans", sans-serif;
+            font-size: clamp(35px, 6vw, 52px);
+
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+
+            letter-spacing: -2px;
+
+            color: var(--cream);
+
+            text-shadow: 0 3px 12px rgba(0, 0, 0, .2);
+
+            transform-style: preserve-3d;
+            backface-visibility: hidden;
+        }
+
+        .time-number.flip {
+            animation: flip-number .55s cubic-bezier(.2, .7, .25, 1);
+        }
+
+        .time-label {
+            margin-top: 13px;
+
+            color: var(--muted);
+
+            font-size: 10px;
+            font-weight: 600;
+
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* Date */
+        .target-date {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+
+            margin-top: 26px;
+
+            color: var(--gold);
+
+            font-size: 12px;
+            font-weight: 600;
+
+            letter-spacing: .5px;
+        }
+
+        .target-date svg {
+            width: 15px;
+            height: 15px;
+
+            stroke: currentColor;
+            flex-shrink: 0;
+        }
+
+        /* Christmas decoration */
+        .decoration {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+
+            margin-top: 30px;
+
+            color: rgba(233, 199, 123, .55);
+
+            font-size: 15px;
+        }
+
+        .decoration span:nth-child(2) {
+            color: #a84b52;
+        }
+
+        .decoration span:nth-child(3) {
+            color: #8ba98d;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 34px;
+
+            color: rgba(168, 185, 173, .65);
+
+            font-size: 11px;
+            letter-spacing: .4px;
+        }
+
+        .footer strong {
+            color: rgba(233, 199, 123, .85);
+            font-weight: 600;
         }
 
         /* Social media */
         .socials {
-            margin-top: 28px;
             display: flex;
+            align-items: center;
             justify-content: center;
-            gap: 24px;
+            gap: 12px;
+
+            margin-top: 25px;
+
+            animation: fade-up .9s .5s ease both;
         }
 
         .socials a {
-            display: flex;
+            display: inline-flex;
             align-items: center;
-            gap: 7px;
-            color: #aaa;
-            font-size: 13px;
+            justify-content: center;
+            gap: 8px;
+
+            padding: 11px 16px;
+
+            border: 1px solid rgba(255, 255, 255, .09);
+            border-radius: 999px;
+
+            background: rgba(255, 255, 255, .035);
+
+            color: #b9c7bd;
+
+            font-size: 12px;
+            font-weight: 500;
+
             text-decoration: none;
-            transition: .3s;
+
+            transition:
+                color .3s ease,
+                background .3s ease,
+                border-color .3s ease,
+                transform .3s ease;
         }
 
         .socials a:hover {
-            color: #fff;
+            color: var(--gold);
+
+            background: rgba(233, 199, 123, .07);
+            border-color: rgba(233, 199, 123, .3);
+
+            transform: translateY(-3px);
         }
 
         .socials svg {
-            width: 17px;
-            height: 17px;
+            width: 16px;
+            height: 16px;
+
             fill: currentColor;
         }
 
-        @media (max-width: 480px) {
-            h2 {
-                font-size: 18px;
+        /* Animations */
+        @keyframes fade-up {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes flip-number {
+            0% {
+                transform: rotateX(0deg);
+                opacity: 1;
+            }
+
+            45% {
+                transform: rotateX(-90deg);
+                opacity: .15;
+            }
+
+            55% {
+                transform: rotateX(90deg);
+                opacity: .15;
+            }
+
+            100% {
+                transform: rotateX(0deg);
+                opacity: 1;
+            }
+        }
+
+        @keyframes logo-glow {
+            0%, 100% {
+                opacity: .55;
+                transform: scale(.95);
+            }
+
+            50% {
+                opacity: .9;
+                transform: scale(1.1);
+            }
+        }
+
+        @keyframes twinkle {
+            0%, 100% {
+                opacity: .55;
+                transform: scale(.9);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.15);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 520px) {
+            body {
+                padding: 30px 18px;
+            }
+
+            .logo-wrapper {
+                margin: 27px 0 22px;
+            }
+
+            .logo {
+                width: 100px;
+                height: 100px;
+            }
+
+            h1 {
+                letter-spacing: -1px;
+            }
+
+            .description {
+                font-size: 13px;
+                max-width: 340px;
+            }
+
+            .divider {
+                margin: 28px 0 25px;
+            }
+
+            .countdown {
+                gap: 8px;
+            }
+
+            .time-card {
+                height: 78px;
+                border-radius: 9px;
+            }
+
+            .time-number {
+                font-size: clamp(28px, 8vw, 38px);
+                letter-spacing: -1px;
+            }
+
+            .time-label {
+                font-size: 9px;
+                letter-spacing: 1px;
+                margin-top: 11px;
+            }
+
+            .target-date {
+                font-size: 11px;
+                margin-top: 22px;
             }
 
             .socials {
-                gap: 18px;
+                gap: 8px;
+            }
+
+            .socials a {
+                padding: 10px 12px;
+                font-size: 11px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .countdown {
+                gap: 6px;
+            }
+
+            .time-card {
+                height: 66px;
+            }
+
+            .time-number {
+                font-size: 26px;
+            }
+
+            .time-label {
+                font-size: 8px;
+                letter-spacing: .5px;
+            }
+
+            .socials {
+                flex-direction: column;
+            }
+
+            .socials a {
+                width: 190px;
+            }
+        }
+
+        /* Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
             }
         }
     </style>
 </head>
 
 <body>
-    <div class="container">
+
+    <div class="background"></div>
+    <div class="ambient ambient-green"></div>
+    <div class="ambient ambient-red"></div>
+
+    <canvas id="snow" aria-hidden="true"></canvas>
+
+    <main class="container">
+
+        <div class="christmas-label">
+            <span class="star">✦</span>
+            Merry Christmas
+            <span class="star">✦</span>
+        </div>
 
         <div class="logo-wrapper">
             <img
                 src="20210430_001848.jpg"
-                alt="Tegal Cyber Team"
+                alt="Logo Tegal Cyber Team"
                 class="logo"
             >
         </div>
 
-        <h2>Website di Domain Ini Sedang Dibuat</h2>
+        <p class="eyebrow">Tegal Cyber Team</p>
 
-        <p>
-            Kami sedang mempersiapkan sesuatu yang baru.<br>
-            Silakan kunjungi kembali nanti.
+        <h1>
+            A little Christmas
+            <span>magic is coming.</span>
+        </h1>
+
+        <p class="description">
+            Kami sedang mempersiapkan sesuatu yang baru.
+            Sebuah perjalanan baru akan segera dimulai.
+            <br>
+            Sampai saatnya tiba, nikmati kehangatan Natal
+            bersama Tegal Cyber Team.
+        </p>
+
+        <div class="divider">
+            <span>✧</span>
+        </div>
+
+        <p class="countdown-heading">
+            Menghitung Hari Menuju Sesuatu yang Baru
+        </p>
+
+        <div
+            class="countdown"
+            id="countdown"
+            role="timer"
+            aria-label="Hitung mundur menuju 10 Januari 2027"
+        >
+
+            <div class="time-unit">
+                <div class="time-card">
+                    <span class="time-number" id="days">00</span>
+                </div>
+                <p class="time-label">Hari</p>
+            </div>
+
+            <div class="time-unit">
+                <div class="time-card">
+                    <span class="time-number" id="hours">00</span>
+                </div>
+                <p class="time-label">Jam</p>
+            </div>
+
+            <div class="time-unit">
+                <div class="time-card">
+                    <span class="time-number" id="minutes">00</span>
+                </div>
+                <p class="time-label">Menit</p>
+            </div>
+
+            <div class="time-unit">
+                <div class="time-card">
+                    <span class="time-number" id="seconds">00</span>
+                </div>
+                <p class="time-label">Detik</p>
+            </div>
+
+        </div>
+
+        <div class="target-date">
+
+            <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+            >
+                <rect x="3" y="5" width="18" height="16" rx="2"/>
+                <path d="M16 3v4M8 3v4M3 11h18"/>
+            </svg>
+
+            <span>10 Januari 2027 · 00.00</span>
+
+        </div>
+
+        <div class="decoration" aria-hidden="true">
+            <span>✦</span>
+            <span>❄</span>
+            <span>✧</span>
+            <span>❄</span>
+            <span>✦</span>
+        </div>
+
+        <p class="footer">
+            Made with <strong>♥</strong> by Tegal Cyber Team
         </p>
 
         <div class="socials">
 
-            <!-- Telegram -->
-            <a href="https://t.me/PublicTCT" target="_blank" rel="noopener noreferrer">
-                <svg viewBox="0 0 24 24">
+            <a
+                href="https://t.me/PublicTCT"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Telegram Channel Tegal Cyber Team"
+            >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M21.9 4.2 18.6 20c-.2 1.1-.9 1.3-1.8.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.5l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20.6 3c.9-.3 1.7.2 1.3 1.2z"/>
                 </svg>
                 Telegram Channel
             </a>
 
-            <!-- TikTok -->
-            <a href="https://www.tiktok.com/@sonicxtct" target="_blank" rel="noopener noreferrer">
-                <svg viewBox="0 0 24 24">
+            <a
+                href="https://www.tiktok.com/@sonicxtct"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok Tegal Cyber Team"
+            >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M19.6 6.2c-1.3-.8-2.2-2.2-2.4-3.7V2h-3.7v13.7a3.2 3.2 0 1 1-3.2-3.2c.3 0 .7 0 1 .1V8.8c-.3 0-.7-.1-1-.1a6.9 6.9 0 1 0 6.9 6.9V8.7c1.4 1 3 1.6 4.8 1.6V6.6c-.9 0-1.7-.2-2.4-.4z"/>
                 </svg>
                 TikTok
             </a>
 
         </div>
-    </div>
+
+    </main>
+
+    <script>
+        /*
+         * COUNTDOWN
+         * Target: 10 Januari 2027, pukul 00.00.
+         * Mengikuti zona waktu lokal pengunjung.
+         */
+
+        const targetDate = new Date(2027, 0, 10, 0, 0, 0).getTime();
+
+        const countdownElements = {
+            days: document.getElementById("days"),
+            hours: document.getElementById("hours"),
+            minutes: document.getElementById("minutes"),
+            seconds: document.getElementById("seconds")
+        };
+
+        const countdownContainer = document.getElementById("countdown");
+
+        let previousValues = {};
+
+        function formatNumber(number) {
+            return String(number).padStart(2, "0");
+        }
+
+        function updateNumber(element, key, value) {
+            const formattedValue = formatNumber(value);
+
+            if (previousValues[key] === formattedValue) {
+                return;
+            }
+
+            previousValues[key] = formattedValue;
+
+            element.textContent = formattedValue;
+
+            element.classList.remove("flip");
+
+            // Restart animasi ketika angka berubah.
+            void element.offsetWidth;
+
+            element.classList.add("flip");
+        }
+
+        function updateCountdown() {
+            const now = Date.now();
+            const difference = targetDate - now;
+
+            if (difference <= 0) {
+                countdownContainer.innerHTML = `
+                    <div style="
+                        grid-column: 1 / -1;
+                        padding: 25px 15px;
+                        border: 1px solid rgba(233, 199, 123, .2);
+                        border-radius: 12px;
+                        background: rgba(255, 255, 255, .035);
+                        color: #e9c77b;
+                        font-family: 'Playfair Display', serif;
+                        font-size: 22px;
+                    ">
+                        The moment has arrived.
+                    </div>
+                `;
+
+                return;
+            }
+
+            const days = Math.floor(
+                difference / (1000 * 60 * 60 * 24)
+            );
+
+            const hours = Math.floor(
+                (difference / (1000 * 60 * 60)) % 24
+            );
+
+            const minutes = Math.floor(
+                (difference / (1000 * 60)) % 60
+            );
+
+            const seconds = Math.floor(
+                (difference / 1000) % 60
+            );
+
+            updateNumber(countdownElements.days, "days", days);
+            updateNumber(countdownElements.hours, "hours", hours);
+            updateNumber(countdownElements.minutes, "minutes", minutes);
+            updateNumber(countdownElements.seconds, "seconds", seconds);
+        }
+
+        updateCountdown();
+
+        setInterval(updateCountdown, 1000);
+
+
+        /*
+         * SNOW PARTICLES
+         * Canvas-based snowfall with responsive particle count.
+         */
+
+        const canvas = document.getElementById("snow");
+        const ctx = canvas.getContext("2d");
+
+        const prefersReducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+        let width = 0;
+        let height = 0;
+        let snowflakes = [];
+
+        const snowColors = [
+            "rgba(255,255,255,.85)",
+            "rgba(222,239,255,.7)",
+            "rgba(233,199,123,.4)"
+        ];
+
+        function resizeCanvas() {
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+            width = window.innerWidth;
+            height = window.innerHeight;
+
+            canvas.width = width * dpr;
+            canvas.height = height * dpr;
+
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            const particleCount = Math.min(
+                100,
+                Math.floor(width / 10)
+            );
+
+            snowflakes = Array.from(
+                { length: particleCount },
+                () => createSnowflake(true)
+            );
+        }
+
+        function createSnowflake(randomY = false) {
+            return {
+                x: Math.random() * width,
+                y: randomY
+                    ? Math.random() * height
+                    : -10,
+
+                radius: Math.random() * 2.2 + .5,
+
+                speed: Math.random() * .7 + .3,
+
+                drift: Math.random() * .5 - .25,
+
+                opacity: Math.random() * .6 + .25,
+
+                color: snowColors[
+                    Math.floor(Math.random() * snowColors.length)
+                ]
+            };
+        }
+
+        function drawSnow() {
+            ctx.clearRect(0, 0, width, height);
+
+            snowflakes.forEach((flake) => {
+                ctx.beginPath();
+
+                ctx.arc(
+                    flake.x,
+                    flake.y,
+                    flake.radius,
+                    0,
+                    Math.PI * 2
+                );
+
+                ctx.fillStyle = flake.color;
+                ctx.globalAlpha = flake.opacity;
+                ctx.fill();
+
+                ctx.globalAlpha = 1;
+
+                if (!prefersReducedMotion) {
+                    flake.y += flake.speed;
+                    flake.x += flake.drift;
+
+                    if (flake.y > height + 10) {
+                        Object.assign(flake, createSnowflake());
+                    }
+
+                    if (flake.x > width + 10) {
+                        flake.x = -10;
+                    }
+
+                    if (flake.x < -10) {
+                        flake.x = width + 10;
+                    }
+                }
+            });
+
+            if (!prefersReducedMotion) {
+                requestAnimationFrame(drawSnow);
+            }
+        }
+
+        resizeCanvas();
+        drawSnow();
+
+        window.addEventListener("resize", resizeCanvas);
+    </script>
+
 </body>
 </html>
