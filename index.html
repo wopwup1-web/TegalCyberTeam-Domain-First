@@ -3,1116 +3,1134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tegal Cyber Team — Segera Hadir</title>
 
-    <title>Tegal Cyber Team</title>
+    <meta name="description" content="Website resmi Tegal Cyber Team sedang dalam tahap pengembangan dan akan segera hadir pada 10 Januari 2027.">
+    <meta name="theme-color" content="#080D1A">
+    <meta name="robots" content="index, follow">
 
-    <meta
-        name="description"
-        content="Tegal Cyber Team sedang mempersiapkan sesuatu yang baru. Rayakan Natal bersama kami dan hitung mundur menuju 10 Januari 2027."
-    >
-
-    <meta name="theme-color" content="#071b16">
-
-    <!-- Open Graph -->
+    <meta property="og:title" content="Tegal Cyber Team — Segera Hadir">
+    <meta property="og:description" content="Website resmi Tegal Cyber Team sedang dipersiapkan dan akan meluncur pada 10 Januari 2027.">
+    <meta property="og:image" content="20210430_001848.jpg">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Tegal Cyber Team — Christmas Countdown">
-    <meta
-        property="og:description"
-        content="Merry Christmas! Sesuatu yang baru sedang dipersiapkan oleh Tegal Cyber Team. Hitung mundur menuju 10 Januari 2027."
-    >
-    <meta property="og:site_name" content="Tegal Cyber Team">
     <meta property="og:locale" content="id_ID">
 
-    <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary">
-    <meta
-        name="twitter:title"
-        content="Tegal Cyber Team — Christmas Countdown"
-    >
-    <meta
-        name="twitter:description"
-        content="Merry Christmas! Hitung mundur menuju 10 Januari 2027 bersama Tegal Cyber Team."
-    >
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tegal Cyber Team — Segera Hadir">
+    <meta name="twitter:description" content="Website resmi Tegal Cyber Team sedang dipersiapkan dan akan meluncur pada 10 Januari 2027.">
+    <meta name="twitter:image" content="20210430_001848.jpg">
 
-    <!-- SEO -->
-    <meta name="robots" content="index, follow">
-    <meta name="author" content="Tegal Cyber Team">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Cpolygon points='32,12 48,36 16,36' fill='%23E5C185'/%3E%3Cpolygon points='32,24 52,48 12,48' fill='%23F8FAFC'/%3E%3Crect x='28' y='48' width='8' height='6' fill='%23B22234'/%3E%3C/svg%3E">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-        rel="stylesheet"
-    >
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         :root {
-            --bg: #071b16;
-            --green: #103b2e;
-            --green-light: #1c5a42;
-            --red: #b8323c;
-            --gold: #e9c77b;
-            --cream: #fff8e9;
-            --muted: #a8b9ad;
+            --sky-top: #070B16;
+            --sky-mid: #101A30;
+            --sky-horizon: #1C2B4B;
+            --surface: rgba(15, 23, 42, 0.74);
+            --surface-solid: #131C31;
+            --surface-bottom: #0E1526;
+            --ink: #F8FAFC;
+            --ink-muted: #CBD5E1;
+            --ink-subtle: #94A3B8;
+            --gold: #E5C185;
+            --gold-soft: rgba(229, 193, 133, 0.25);
+            --crimson: #B22234;
+            --evergreen: #1B4332;
+            --border-subtle: rgba(226, 232, 240, 0.15);
+            --font-serif: "Cormorant Garamond", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
-        html {
-            scroll-behavior: smooth;
+        html, body {
+            width: 100%; min-height: 100dvh; overflow-x: hidden;
+            background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 56%, var(--sky-horizon) 100%);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
         }
 
         body {
-            min-height: 100vh;
-            min-height: 100svh;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            padding: 36px 20px;
-
-            color: var(--cream);
-            background: var(--bg);
-
-            font-family: "DM Sans", sans-serif;
-            text-align: center;
-
-            overflow-x: hidden;
-            isolation: isolate;
+            position: relative; display: flex; flex-direction: column;
+            align-items: center; justify-content: center;
+            padding: 28px 20px 280px;
         }
 
-        /* Background */
-        .background {
-            position: fixed;
-            inset: 0;
-            z-index: -3;
-
-            background:
-                radial-gradient(
-                    ellipse at 50% -10%,
-                    rgba(42, 111, 77, .36),
-                    transparent 55%
-                ),
-                radial-gradient(
-                    ellipse at 10% 90%,
-                    rgba(120, 29, 42, .22),
-                    transparent 45%
-                ),
-                linear-gradient(
-                    145deg,
-                    #061712,
-                    #0a211a 55%,
-                    #061510
-                );
+        /* Cinematic Anime Letterbox Frame */
+        body::before {
+            content: ""; position: fixed; inset: 12px; pointer-events: none; z-index: 6;
+            border: 1px solid rgba(229, 193, 133, 0.2);
+            border-radius: 6px;
         }
 
-        .background::before {
-            content: "";
-            position: absolute;
-            inset: 0;
+        /* Ambient Aurora & Moonlight Beams */
+        .aurora { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; will-change: transform; }
+        .aurora-blob { position: absolute; width: 580px; height: 580px; border-radius: 50%; filter: blur(115px); will-change: transform; }
+        .aurora-blob.a { top: -180px; left: -140px; background-color: #1B4332; opacity: 0.24; }
+        .aurora-blob.b { right: -160px; bottom: 8%; background-color: #B22234; opacity: 0.12; }
 
-            background-image:
-                radial-gradient(
-                    circle,
-                    rgba(233, 199, 123, .8) 1px,
-                    transparent 1.5px
-                );
-
-            background-size: 90px 90px;
-            opacity: .12;
-
-            mask-image: linear-gradient(
-                to bottom,
-                black,
-                transparent 75%
-            );
+        .light-beam {
+            position: fixed; top: -20%; right: 5%; width: 320px; height: 140%;
+            background: linear-gradient(180deg, rgba(229, 193, 133, 0.08) 0%, rgba(226, 232, 240, 0.03) 55%, rgba(226, 232, 240, 0) 100%);
+            transform: rotate(-22deg); transform-origin: top center;
+            filter: blur(28px); pointer-events: none; z-index: 1; will-change: transform, opacity;
         }
 
-        .background::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-
-            background:
-                linear-gradient(
-                    90deg,
-                    rgba(0, 0, 0, .12),
-                    transparent 25%,
-                    transparent 75%,
-                    rgba(0, 0, 0, .12)
-                );
+        /* Opening Christmas Surprise PV Card */
+        .christmas-modal {
+            position: fixed; inset: 0; z-index: 50;
+            display: flex; align-items: center; justify-content: center;
+            padding: 20px;
+            background: rgba(7, 11, 22, 0.86);
+            backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
         }
-
-        /* Snow canvas */
-        #snow {
-            position: fixed;
-            inset: 0;
-
-            width: 100%;
-            height: 100%;
-
+        .christmas-modal.is-hidden {
             pointer-events: none;
-            z-index: 5;
+        }
+        .christmas-card {
+            position: relative; width: 100%; max-width: 450px;
+            padding: 44px 34px 36px; text-align: center;
+            background: linear-gradient(165deg, rgba(20, 30, 54, 0.96) 0%, rgba(11, 17, 32, 0.98) 100%);
+            border: 1px solid rgba(229, 193, 133, 0.38);
+            border-radius: 16px; overflow: hidden;
+            box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+        .christmas-card::before {
+            content: ""; position: absolute; inset: 9px;
+            border: 1px solid rgba(229, 193, 133, 0.16);
+            border-radius: 10px; pointer-events: none;
+        }
+        .card-sweep {
+            position: absolute; top: -40%; left: -60%; width: 55%; height: 180%;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(229,193,133,0.14) 50%, rgba(255,255,255,0) 100%);
+            transform: rotate(20deg); pointer-events: none;
+        }
+        .christmas-ornament {
+            width: 48px; height: 48px; margin: 0 auto 14px;
+            color: var(--gold); overflow: visible;
+        }
+        .christmas-ornament path, .christmas-ornament circle {
+            stroke-dasharray: 120; stroke-dashoffset: 120;
+        }
+        .christmas-kicker {
+            font-size: 11px; font-weight: 600; letter-spacing: 0.24em;
+            text-transform: uppercase; color: var(--gold);
+            margin-bottom: 10px;
+        }
+        .christmas-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.1rem, 5.2vw, 2.75rem); font-weight: 700;
+            line-height: 1.15; color: #FFFFFF;
+            margin-bottom: 12px;
+        }
+        .christmas-title .pv-word { display: inline-block; overflow: hidden; vertical-align: top; }
+        .christmas-title .pv-word-inner { display: inline-block; }
+        .christmas-message {
+            font-size: 14px; line-height: 1.7; color: var(--ink-muted);
+            margin-bottom: 28px;
+        }
+        .christmas-btn {
+            position: relative; overflow: hidden;
+            display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+            padding: 12px 30px;
+            background: var(--gold); color: #070B16;
+            border: none; border-radius: 999px;
+            font-family: var(--font-sans); font-size: 13px; font-weight: 700;
+            letter-spacing: 0.05em; cursor: pointer;
+            box-shadow: 0 8px 24px rgba(229, 193, 133, 0.3);
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+        .christmas-btn:hover { background: #F2D7A8; transform: translateY(-2px); }
+        .christmas-btn:active { transform: scale(0.97); }
+
+        /* Sky Stage */
+        .sky-stage {
+            position: fixed; top: 0; left: 0; right: 0; height: 240px;
+            pointer-events: none; z-index: 1; overflow: visible;
         }
 
-        /* Ambient lights */
-        .ambient {
-            position: fixed;
-            width: 400px;
-            height: 400px;
-
+        .sky-moon {
+            position: absolute; top: 40px; right: 12%; width: 82px; height: 82px;
             border-radius: 50%;
-            filter: blur(110px);
+            background: radial-gradient(circle at 36% 32%, #FFFFFF 0%, #E2E8F0 60%, #CBD5E1 100%);
+            box-shadow: 0 0 38px 10px rgba(226, 232, 240, 0.24), 0 0 90px 28px rgba(229, 193, 133, 0.12);
+            opacity: 0.94; will-change: transform;
+        }
+        .sky-moon::before, .sky-moon::after { content: ""; position: absolute; border-radius: 50%; background: rgba(148, 163, 184, 0.24); }
+        .sky-moon::before { width: 14px; height: 14px; top: 20px; left: 24px; }
+        .sky-moon::after { width: 8px; height: 8px; top: 46px; left: 46px; }
 
-            pointer-events: none;
-            z-index: -2;
+        .sky-stars { position: absolute; inset: 0; }
+        .sky-stars span {
+            position: absolute; width: 2px; height: 2px; background: #F8FAFC;
+            border-radius: 50%; box-shadow: 0 0 4px rgba(248, 250, 252, 0.85);
+            opacity: 0.25; animation: starTwinkle 3.2s ease-in-out infinite;
+            will-change: opacity, transform;
+        }
+        .sky-stars span.anime-glint {
+            width: 9px; height: 9px; background: var(--gold); box-shadow: none;
+            clip-path: polygon(50% 0%, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0% 50%, 40% 40%);
+            filter: drop-shadow(0 0 6px rgba(229, 193, 133, 0.9));
+        }
+        @keyframes starTwinkle { 0%,100% { opacity: 0.2; transform: scale(0.85); } 50% { opacity: 0.95; transform: scale(1.25); } }
 
-            opacity: .22;
+        /* Anime Shooting Star */
+        .shooting-star {
+            position: fixed; top: 0; left: 0; width: 110px; height: 2px;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(229,193,133,0.9) 70%, #FFFFFF 100%);
+            border-radius: 999px; filter: drop-shadow(0 0 6px #E5C185);
+            opacity: 0; pointer-events: none; z-index: 1; will-change: transform, opacity;
         }
 
-        .ambient-green {
-            background: #24744d;
-            top: -200px;
-            left: -150px;
+        /* Clean, Unclipped Flying Sleigh */
+        .sky-flight {
+            position: absolute; top: 28px; left: 0;
+            width: clamp(240px, 28vw, 360px);
+            will-change: transform;
+        }
+        .sky-flight-bob { will-change: transform; }
+        .sleigh-svg { width: 100%; height: auto; display: block; overflow: visible; filter: drop-shadow(0 4px 12px rgba(7, 11, 22, 0.55)); }
+
+        .deer-leg { transform-box: fill-box; transform-origin: 50% 10%; }
+        .deer-leg-1 { animation: deerStrideA 0.48s infinite ease-in-out; }
+        .deer-leg-2 { animation: deerStrideB 0.48s infinite ease-in-out; }
+        @keyframes deerStrideA { 0%,100% { transform: rotate(-18deg); } 50% { transform: rotate(20deg); } }
+        @keyframes deerStrideB { 0%,100% { transform: rotate(18deg); } 50% { transform: rotate(-20deg); } }
+
+        .rudolph-glow { animation: nosePulse 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 50%; }
+        @keyframes nosePulse { 0%,100% { opacity: 0.4; transform: scale(1); } 50% { opacity: 0.95; transform: scale(1.35); } }
+
+        .sky-trail { position: fixed; inset: 0; pointer-events: none; z-index: 1; overflow: hidden; }
+        .sky-trail-dot {
+            position: absolute; width: 4px; height: 4px; border-radius: 50%;
+            background: radial-gradient(circle, rgba(229, 193, 133, 0.95) 0%, rgba(229, 193, 133, 0) 100%);
+            pointer-events: none; will-change: transform, opacity;
         }
 
-        .ambient-red {
-            background: #9f2435;
-            bottom: -250px;
-            right: -150px;
-        }
+        #snow-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; }
 
-        /* Main layout */
         .container {
-            position: relative;
-            z-index: 2;
-
-            width: 100%;
-            max-width: 720px;
-
-            display: flex;
-            flex-direction: column;
-            align-items: center;
+            position: relative; z-index: 3; width: 100%; max-width: 680px;
+            text-align: center; display: flex; flex-direction: column; align-items: center;
         }
 
-        /* Christmas label */
-        .christmas-label {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-
-            padding: 9px 15px;
-
-            border: 1px solid rgba(233, 199, 123, .2);
-            border-radius: 999px;
-
-            background: rgba(255, 255, 255, .035);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-
-            color: var(--gold);
-
-            font-size: 10px;
-            font-weight: 700;
-            letter-spacing: 2.5px;
-            text-transform: uppercase;
-
-            animation: fade-up .8s ease both;
+        .brand-badge {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 6px 16px;
+            background: var(--surface);
+            backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--gold-soft); border-radius: 999px;
+            font-size: 11px; font-weight: 600; letter-spacing: 0.14em;
+            text-transform: uppercase; color: var(--gold);
+            margin-bottom: 18px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+        }
+        .brand-badge-dot {
+            width: 6px; height: 6px; border-radius: 50%;
+            background-color: var(--crimson); transform-origin: 50% 50%;
         }
 
-        .christmas-label .star {
-            font-size: 13px;
-            animation: twinkle 2s ease-in-out infinite;
-        }
-
-        /* Logo */
         .logo-wrapper {
-            position: relative;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            margin: 32px 0 24px;
-
-            animation: fade-up .9s .1s ease both;
+            position: relative; display: inline-flex; justify-content: center;
+            align-items: center; margin-bottom: 20px;
         }
-
-        .logo-wrapper::before {
-            content: "";
-
-            position: absolute;
-            width: 155px;
-            height: 155px;
-
-            border-radius: 50%;
-
-            background: rgba(233, 199, 123, .23);
-            filter: blur(38px);
-
-            animation: logo-glow 5s ease-in-out infinite;
+        .logo-ring {
+            position: absolute; inset: -11px; border-radius: 50%;
+            border: 1px dashed rgba(229, 193, 133, 0.4);
+            pointer-events: none; will-change: transform;
         }
-
+        .logo-ring-outer {
+            position: absolute; inset: -18px; border-radius: 50%;
+            border: 1px solid rgba(229, 193, 133, 0.16);
+            pointer-events: none; will-change: transform;
+        }
         .logo {
-            position: relative;
-
-            width: 112px;
-            height: 112px;
-
-            object-fit: cover;
-            border-radius: 50%;
-
-            border: 2px solid rgba(233, 199, 123, .65);
-
-            box-shadow:
-                0 0 0 7px rgba(233, 199, 123, .045),
-                0 0 40px rgba(233, 199, 123, .12);
+            width: 80px; height: 80px; border-radius: 50%; object-fit: cover;
+            background-color: var(--surface-solid);
+            border: 2px solid rgba(229, 193, 133, 0.65);
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45); will-change: transform;
         }
-
-        /* Typography */
-        .eyebrow {
-            color: var(--gold);
-
-            font-size: 11px;
-            font-weight: 700;
-
-            letter-spacing: 4px;
-            text-transform: uppercase;
-
-            margin-bottom: 13px;
-
-            animation: fade-up .9s .15s ease both;
+        .logo-fallback {
+            width: 80px; height: 80px; border-radius: 50%;
+            display: none; align-items: center; justify-content: center;
+            background: linear-gradient(145deg, #1C2942, #0F172A);
+            border: 2px solid rgba(229, 193, 133, 0.65);
+            font-family: var(--font-serif); font-size: 24px; font-weight: 700;
+            letter-spacing: 0.06em; color: var(--gold);
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
         }
 
         h1 {
-            font-family: "Playfair Display", serif;
+            font-family: var(--font-serif);
+            font-size: clamp(1.75rem, 3.6vw, 2.45rem); font-weight: 700;
+            letter-spacing: -0.01em; color: #FFFFFF; margin-bottom: 10px; line-height: 1.2;
+        }
+        .hero-title .word { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+        .hero-title .word-inner { display: inline-block; will-change: transform; }
 
-            font-size: clamp(35px, 7vw, 60px);
-            font-weight: 600;
-            line-height: 1.15;
-
-            letter-spacing: -1.8px;
-
-            color: var(--cream);
-
-            animation: fade-up .9s .2s ease both;
+        .subtitle {
+            color: var(--ink-muted); font-size: clamp(0.9rem, 1.4vw, 0.98rem);
+            line-height: 1.65; max-width: 440px; margin-bottom: 28px;
         }
 
-        h1 span {
-            display: block;
-
-            color: var(--gold);
-            font-style: italic;
-
-            font-weight: 500;
-        }
-
-        .description {
-            max-width: 440px;
-
-            margin-top: 20px;
-
-            color: var(--muted);
-
-            font-size: 14px;
-            line-height: 1.9;
-
-            animation: fade-up .9s .3s ease both;
-        }
-
-        /* Divider */
-        .divider {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 15px;
-
-            width: 180px;
-            margin: 35px 0 30px;
-
-            color: var(--gold);
-            opacity: .65;
-        }
-
-        .divider::before,
-        .divider::after {
-            content: "";
-            flex: 1;
-
-            height: 1px;
-
-            background: linear-gradient(
-                90deg,
-                transparent,
-                var(--gold)
-            );
-        }
-
-        .divider::after {
-            transform: rotate(180deg);
-        }
-
-        /* Countdown */
+        .countdown-section { width: 100%; margin-bottom: 26px; }
         .countdown-heading {
-            color: var(--cream);
-
-            font-size: 12px;
-            font-weight: 600;
-
-            letter-spacing: 2px;
-            text-transform: uppercase;
-
-            margin-bottom: 22px;
+            font-size: 11px; font-weight: 600; letter-spacing: 0.18em;
+            text-transform: uppercase; color: var(--gold); margin-bottom: 14px;
         }
-
-        .countdown {
-            width: 100%;
-
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 12px;
-
-            perspective: 1000px;
-
-            animation: fade-up .9s .4s ease both;
+        .countdown-housing {
+            position: relative; display: inline-flex; justify-content: center;
+            padding: 14px 18px 16px;
+            background: var(--surface);
+            backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--border-subtle);
+            border-radius: 18px; overflow: hidden;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 34px rgba(0, 0, 0, 0.38);
+            will-change: transform;
         }
-
-        .time-unit {
-            min-width: 0;
+        .housing-shine {
+            position: absolute; top: -30%; bottom: -30%; left: 0; width: 45%;
+            z-index: 3; pointer-events: none;
+            background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(229,193,133,0.18) 50%, rgba(255,255,255,0) 100%);
+            transform: translateX(-220%); filter: blur(2px);
         }
-
-        /* 3D flip card */
-        .time-card {
-            position: relative;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            height: 100px;
-
-            overflow: hidden;
-
-            border-radius: 12px;
-
-            background:
-                linear-gradient(
-                    145deg,
-                    rgba(255, 255, 255, .075),
-                    rgba(255, 255, 255, .018)
-                );
-
-            border: 1px solid rgba(233, 199, 123, .16);
-
-            box-shadow:
-                0 12px 30px rgba(0, 0, 0, .18),
-                inset 0 1px 0 rgba(255, 255, 255, .04);
-
-            transform-style: preserve-3d;
+        .countdown-grid { display: flex; justify-content: center; align-items: flex-start; gap: clamp(8px, 2vw, 18px); }
+        .countdown-unit { display: flex; flex-direction: column; align-items: center; gap: 9px; }
+        .flip-card {
+            position: relative; width: clamp(64px, 15.5vw, 108px); height: clamp(76px, 17.5vw, 120px);
+            perspective: 900px; border-radius: 10px; background-color: #070B16; padding: 2px;
+            border: 1px solid rgba(229, 193, 133, 0.22);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+            user-select: none;
         }
-
-        /* Center split line */
-        .time-card::before {
-            content: "";
-
-            position: absolute;
-            top: 50%;
-            left: 0;
-            right: 0;
-
-            height: 1px;
-
-            background: rgba(0, 0, 0, .35);
-
-            z-index: 2;
+        .flip-card::after {
+            content: ""; position: absolute; left: 4px; right: 4px; bottom: -4px; height: 4px;
+            background-color: rgba(229, 193, 133, 0.16); border-radius: 0 0 8px 8px; z-index: -1;
         }
-
-        .time-card::after {
-            content: "";
-
-            position: absolute;
-            inset: 0;
-
-            background: linear-gradient(
-                180deg,
-                rgba(255, 255, 255, .025),
-                transparent 50%,
-                rgba(0, 0, 0, .12)
-            );
-
-            pointer-events: none;
+        .flip-half {
+            position: absolute; left: 2px; width: calc(100% - 4px); height: calc(50% - 2px);
+            overflow: hidden; background-color: var(--surface-solid);
+            display: flex; justify-content: center;
+            font-size: clamp(1.85rem, 4.6vw, 3.2rem); font-weight: 700;
+            font-variant-numeric: tabular-nums; letter-spacing: -0.03em; color: #F8FAFC;
+            backface-visibility: hidden; -webkit-backface-visibility: hidden;
         }
-
-        .time-number {
-            display: block;
-
-            font-family: "DM Sans", sans-serif;
-            font-size: clamp(35px, 6vw, 52px);
-
-            font-weight: 700;
-            font-variant-numeric: tabular-nums;
-
-            letter-spacing: -2px;
-
-            color: var(--cream);
-
-            text-shadow: 0 3px 12px rgba(0, 0, 0, .2);
-
-            transform-style: preserve-3d;
-            backface-visibility: hidden;
+        .flip-half span { display: block; height: clamp(72px, 17.5vw, 116px); line-height: clamp(72px, 17.5vw, 116px); }
+        .flip-top, .flip-flap-top {
+            top: 2px; align-items: flex-start; border-radius: 8px 8px 0 0;
+            border-bottom: 1px solid rgba(7, 11, 22, 0.85);
+            box-shadow: inset 0 -4px 8px rgba(0, 0, 0, 0.22);
         }
-
-        .time-number.flip {
-            animation: flip-number .55s cubic-bezier(.2, .7, .25, 1);
+        .flip-bottom, .flip-flap-bottom {
+            bottom: 2px; align-items: flex-end; background-color: var(--surface-bottom);
+            border-radius: 0 0 8px 8px; border-top: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.25);
         }
-
-        .time-label {
-            margin-top: 13px;
-
-            color: var(--muted);
-
-            font-size: 10px;
-            font-weight: 600;
-
-            letter-spacing: 2px;
-            text-transform: uppercase;
+        .flip-flap-top { z-index: 3; transform-origin: bottom center; transform: rotateX(0deg); }
+        .flip-flap-bottom { z-index: 2; transform-origin: top center; transform: rotateX(90deg); }
+        .flip-card.is-flipping .flip-flap-top { animation: flipTopDown 0.21s cubic-bezier(0.45, 0.05, 0.55, 0.95) forwards; }
+        .flip-card.is-flipping .flip-flap-bottom { animation: flipBottomDown 0.21s 0.21s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+        @keyframes flipTopDown { 0% { transform: rotateX(0deg); filter: brightness(1); } 100% { transform: rotateX(-90deg); filter: brightness(0.75); } }
+        @keyframes flipBottomDown { 0% { transform: rotateX(90deg); filter: brightness(0.75); } 100% { transform: rotateX(0deg); filter: brightness(1); } }
+        .flip-hinge {
+            position: absolute; top: 50%; left: 0; right: 0; height: 2px;
+            background-color: rgba(7, 11, 22, 0.7); transform: translateY(-50%);
+            z-index: 4; pointer-events: none;
         }
-
-        /* Date */
-        .target-date {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-
-            margin-top: 26px;
-
-            color: var(--gold);
-
-            font-size: 12px;
-            font-weight: 600;
-
-            letter-spacing: .5px;
+        .flip-hinge::before, .flip-hinge::after {
+            content: ""; position: absolute; top: -4px; width: 4px; height: 10px;
+            background-color: var(--gold); border: 1px solid #78350F; border-radius: 2px;
         }
-
-        .target-date svg {
-            width: 15px;
-            height: 15px;
-
-            stroke: currentColor;
-            flex-shrink: 0;
+        .flip-hinge::before { left: -1px; }
+        .flip-hinge::after { right: -1px; }
+        .unit-label { font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-subtle); }
+        .countdown-complete {
+            display: none; margin-top: 14px; padding: 10px 18px;
+            background-color: var(--evergreen); color: #FFFFFF;
+            border: 1px solid var(--gold-soft);
+            border-radius: 8px; font-size: 14px; font-weight: 600;
         }
+        .countdown-complete.is-visible { display: inline-block; }
 
-        /* Christmas decoration */
-        .decoration {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 9px;
-
-            margin-top: 30px;
-
-            color: rgba(233, 199, 123, .55);
-
-            font-size: 15px;
-        }
-
-        .decoration span:nth-child(2) {
-            color: #a84b52;
-        }
-
-        .decoration span:nth-child(3) {
-            color: #8ba98d;
-        }
-
-        /* Footer */
-        .footer {
-            margin-top: 34px;
-
-            color: rgba(168, 185, 173, .65);
-
-            font-size: 11px;
-            letter-spacing: .4px;
-        }
-
-        .footer strong {
-            color: rgba(233, 199, 123, .85);
-            font-weight: 600;
-        }
-
-        /* Social media */
-        .socials {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-
-            margin-top: 25px;
-
-            animation: fade-up .9s .5s ease both;
-        }
-
+        .socials { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px; }
         .socials a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
+            position: relative; overflow: hidden;
+            display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px;
+            background: var(--surface);
+            backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+            color: var(--ink);
+            border: 1px solid var(--border-subtle); border-radius: 8px;
+            font-size: 13px; font-weight: 600; text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            transition: border-color 0.2s ease, color 0.2s ease;
+            will-change: transform;
+        }
+        .socials a:hover { border-color: var(--gold); color: var(--gold); }
+        .socials a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+        .socials svg { width: 15px; height: 15px; fill: currentColor; flex-shrink: 0; }
 
-            padding: 11px 16px;
+        /* Grounded Winter Landscape */
+        .landscape {
+            position: fixed; left: 0; right: 0; bottom: 0; height: 260px;
+            pointer-events: none; z-index: 2; overflow: hidden;
+        }
+        .landscape svg { width: 100%; height: 100%; display: block; transform-origin: center bottom; will-change: transform; }
 
-            border: 1px solid rgba(255, 255, 255, .09);
-            border-radius: 999px;
+        .chimney-smoke { animation: smokeRise 4.2s ease-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+        @keyframes smokeRise { 0% { transform: translateY(0) scale(0.8); opacity: 0.55; } 100% { transform: translateY(-24px) translateX(10px) scale(1.35); opacity: 0; } }
 
-            background: rgba(255, 255, 255, .035);
+        .tree-sway { animation: subtleSway 6s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center bottom; }
+        @keyframes subtleSway { from { transform: rotate(-0.8deg); } to { transform: rotate(0.8deg); } }
 
-            color: #b9c7bd;
+        .lantern-glow { animation: lanternPulse 3s ease-in-out infinite alternate; }
+        @keyframes lanternPulse { from { opacity: 0.35; } to { opacity: 0.7; } }
 
-            font-size: 12px;
-            font-weight: 500;
+        .win-flicker { animation: winWarmth 4s ease-in-out infinite alternate; }
+        @keyframes winWarmth { from { opacity: 0.84; } to { opacity: 1; } }
 
-            text-decoration: none;
-
-            transition:
-                color .3s ease,
-                background .3s ease,
-                border-color .3s ease,
-                transform .3s ease;
+        @media (max-width: 900px) {
+            .sky-stage { height: 210px; }
+            .sky-moon { width: 68px; height: 68px; }
+            .sky-flight { width: clamp(220px, 38vw, 300px); }
         }
 
-        .socials a:hover {
-            color: var(--gold);
-
-            background: rgba(233, 199, 123, .07);
-            border-color: rgba(233, 199, 123, .3);
-
-            transform: translateY(-3px);
+        @media (max-width: 640px) {
+            body { padding: 24px 14px 210px; }
+            body::before { inset: 8px; }
+            .sky-stage { height: 180px; }
+            .sky-moon { width: 52px; height: 52px; top: 30px; right: 10%; }
+            .sky-flight { top: 24px; width: 210px; }
+            .aurora-blob { width: 380px; height: 380px; filter: blur(70px); }
+            .logo, .logo-fallback { width: 70px; height: 70px; }
+            .subtitle { margin-bottom: 22px; }
+            .countdown-housing { padding: 10px 12px 12px; border-radius: 14px; }
+            .landscape { height: 190px; }
+            .christmas-card { padding: 34px 22px 28px; }
         }
 
-        .socials svg {
-            width: 16px;
-            height: 16px;
-
-            fill: currentColor;
+        @media (max-width: 360px) {
+            .countdown-grid { gap: 6px; }
+            .flip-card { width: 58px; height: 68px; }
+            .flip-half span { height: 64px; line-height: 64px; }
         }
 
-        /* Animations */
-        @keyframes fade-up {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes flip-number {
-            0% {
-                transform: rotateX(0deg);
-                opacity: 1;
-            }
-
-            45% {
-                transform: rotateX(-90deg);
-                opacity: .15;
-            }
-
-            55% {
-                transform: rotateX(90deg);
-                opacity: .15;
-            }
-
-            100% {
-                transform: rotateX(0deg);
-                opacity: 1;
-            }
-        }
-
-        @keyframes logo-glow {
-            0%, 100% {
-                opacity: .55;
-                transform: scale(.95);
-            }
-
-            50% {
-                opacity: .9;
-                transform: scale(1.1);
-            }
-        }
-
-        @keyframes twinkle {
-            0%, 100% {
-                opacity: .55;
-                transform: scale(.9);
-            }
-
-            50% {
-                opacity: 1;
-                transform: scale(1.15);
-            }
-        }
-
-        /* Responsive */
-        @media (max-width: 520px) {
-            body {
-                padding: 30px 18px;
-            }
-
-            .logo-wrapper {
-                margin: 27px 0 22px;
-            }
-
-            .logo {
-                width: 100px;
-                height: 100px;
-            }
-
-            h1 {
-                letter-spacing: -1px;
-            }
-
-            .description {
-                font-size: 13px;
-                max-width: 340px;
-            }
-
-            .divider {
-                margin: 28px 0 25px;
-            }
-
-            .countdown {
-                gap: 8px;
-            }
-
-            .time-card {
-                height: 78px;
-                border-radius: 9px;
-            }
-
-            .time-number {
-                font-size: clamp(28px, 8vw, 38px);
-                letter-spacing: -1px;
-            }
-
-            .time-label {
-                font-size: 9px;
-                letter-spacing: 1px;
-                margin-top: 11px;
-            }
-
-            .target-date {
-                font-size: 11px;
-                margin-top: 22px;
-            }
-
-            .socials {
-                gap: 8px;
-            }
-
-            .socials a {
-                padding: 10px 12px;
-                font-size: 11px;
-            }
-        }
-
-        @media (max-width: 350px) {
-            .countdown {
-                gap: 6px;
-            }
-
-            .time-card {
-                height: 66px;
-            }
-
-            .time-number {
-                font-size: 26px;
-            }
-
-            .time-label {
-                font-size: 8px;
-                letter-spacing: .5px;
-            }
-
-            .socials {
-                flex-direction: column;
-            }
-
-            .socials a {
-                width: 190px;
-            }
-        }
-
-        /* Accessibility */
         @media (prefers-reduced-motion: reduce) {
-            *,
-            *::before,
-            *::after {
-                animation-duration: .01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: .01ms !important;
+            .deer-leg-1, .deer-leg-2, .rudolph-glow, .sky-stars span,
+            .chimney-smoke, .tree-sway, .lantern-glow, .win-flicker {
+                animation: none !important;
             }
+            .flip-card.is-flipping .flip-flap-top, .flip-card.is-flipping .flip-flap-bottom { animation: none !important; }
         }
     </style>
 </head>
 
 <body>
+    <!-- Opening Christmas Surprise PV Card -->
+    <div class="christmas-modal" id="christmas-modal" role="dialog" aria-modal="true" aria-labelledby="christmas-title">
+        <div class="christmas-card">
+            <span class="card-sweep" aria-hidden="true"></span>
+            <svg class="christmas-ornament" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M24 4 L24 10"/>
+                <circle cx="24" cy="26" r="14"/>
+                <path d="M24 16 L26.5 22 L33 22 L27.8 25.8 L29.8 32 L24 28.2 L18.2 32 L20.2 25.8 L15 22 L21.5 22 Z" fill="currentColor" opacity="0.25"/>
+            </svg>
+            <p class="christmas-kicker">Tegal Cyber Team</p>
+            <h2 class="christmas-title" id="christmas-title">Selamat Hari Natal</h2>
+            <p class="christmas-message">
+                Semoga damai, kehangatan, dan sukacita Natal menyertai kita semua di penghujung tahun ini.
+            </p>
+            <button type="button" class="christmas-btn" id="close-christmas-modal">Masuk ke Halaman</button>
+        </div>
+    </div>
 
-    <div class="background"></div>
-    <div class="ambient ambient-green"></div>
-    <div class="ambient ambient-red"></div>
+    <div class="aurora" aria-hidden="true">
+        <div class="aurora-blob a"></div>
+        <div class="aurora-blob b"></div>
+    </div>
+    <div class="light-beam" aria-hidden="true"></div>
+    <div class="shooting-star" aria-hidden="true"></div>
+    <div class="sky-trail" aria-hidden="true"></div>
 
-    <canvas id="snow" aria-hidden="true"></canvas>
+    <!-- Anime Night Sky -->
+    <div class="sky-stage" aria-hidden="true">
+        <div class="sky-moon"></div>
+        <div class="sky-stars"></div>
+
+        <div class="sky-flight">
+            <div class="sky-flight-bob">
+                <svg class="sleigh-svg" viewBox="0 0 360 100" preserveAspectRatio="xMidYMid meet">
+                    <path d="M112,56 Q190,52 292,46" fill="none" stroke="#E5C185" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
+
+                    <g transform="translate(274, 28)">
+                        <ellipse cx="14" cy="18" rx="12" ry="5.5" fill="#8B5A2B"/>
+                        <path d="M20,15 L26,7 L31,10 L26,20 Z" fill="#8B5A2B"/>
+                        <ellipse cx="30" cy="9" rx="4.8" ry="3.8" fill="#8B5A2B"/>
+                        <path d="M27,5 L25,0 M28,4 L31,-1 M30,6 L33,1" stroke="#E5C185" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+                        <circle class="rudolph-glow" cx="35" cy="10" r="3.5" fill="#E63946"/>
+                        <circle cx="35" cy="10" r="1.5" fill="#FF4D6D"/>
+                        <line class="deer-leg deer-leg-1" x1="7" y1="22" x2="3" y2="33" stroke="#8B5A2B" stroke-width="2.2" stroke-linecap="round"/>
+                        <line class="deer-leg deer-leg-2" x1="21" y1="22" x2="26" y2="32" stroke="#8B5A2B" stroke-width="2.2" stroke-linecap="round"/>
+                    </g>
+
+                    <g transform="translate(198, 33)">
+                        <ellipse cx="14" cy="18" rx="12" ry="5.5" fill="#734822"/>
+                        <path d="M20,15 L26,7 L31,10 L26,20 Z" fill="#734822"/>
+                        <ellipse cx="30" cy="9" rx="4.8" ry="3.8" fill="#734822"/>
+                        <path d="M27,5 L25,0 M28,4 L31,-1 M30,6 L33,1" stroke="#D6B178" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+                        <line class="deer-leg deer-leg-1" x1="7" y1="22" x2="3" y2="33" stroke="#734822" stroke-width="2.2" stroke-linecap="round"/>
+                        <line class="deer-leg deer-leg-2" x1="21" y1="22" x2="26" y2="32" stroke="#734822" stroke-width="2.2" stroke-linecap="round"/>
+                    </g>
+
+                    <g transform="translate(22, 26)">
+                        <path d="M4,46 L100,46 Q114,46 114,32" fill="none" stroke="#E5C185" stroke-width="2.4" stroke-linecap="round"/>
+                        <line x1="24" y1="38" x2="24" y2="46" stroke="#B4925A" stroke-width="2"/>
+                        <line x1="82" y1="38" x2="82" y2="46" stroke="#B4925A" stroke-width="2"/>
+                        <path d="M8,24 L72,24 L82,32 L106,30 L102,40 L12,40 Z" fill="#B22234"/>
+                        <path d="M8,24 L72,24 L82,32 L106,30" fill="none" stroke="#E5C185" stroke-width="1.8"/>
+                        <ellipse cx="26" cy="18" rx="11" ry="9" fill="#1B4332"/>
+                        <rect x="64" y="10" width="13" height="15" rx="4" fill="#B22234"/>
+                        <circle cx="70.5" cy="6" r="4.8" fill="#FFE4D6"/>
+                        <path d="M66,7 Q70.5,13 75,7 Z" fill="#F8FAFC"/>
+                        <path d="M66,3.5 Q70.5,-4 75,3.5 Z" fill="#B22234"/>
+                        <rect x="65.5" y="2.5" width="10" height="2" rx="1" fill="#F8FAFC"/>
+                        <circle cx="65" cy="0.5" r="1.6" fill="#F8FAFC"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="snow-canvas" aria-hidden="true"></canvas>
 
     <main class="container">
-
-        <div class="christmas-label">
-            <span class="star">✦</span>
-            Merry Christmas
-            <span class="star">✦</span>
+        <div class="brand-badge">
+            <span class="brand-badge-dot" aria-hidden="true"></span>
+            <span>Tegal Cyber Team</span>
         </div>
 
         <div class="logo-wrapper">
-            <img
-                src="20210430_001848.jpg"
-                alt="Logo Tegal Cyber Team"
-                class="logo"
-            >
+            <span class="logo-ring-outer" aria-hidden="true"></span>
+            <span class="logo-ring" aria-hidden="true"></span>
+            <img src="20210430_001848.jpg" alt="Tegal Cyber Team" class="logo" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
+            <div class="logo-fallback" aria-label="Tegal Cyber Team">TCT</div>
         </div>
 
-        <p class="eyebrow">Tegal Cyber Team</p>
+        <h1 class="hero-title">Website di Domain Ini Sedang Dibuat</h1>
 
-        <h1>
-            A little Christmas
-            <span>magic is coming.</span>
-        </h1>
-
-        <p class="description">
-            Kami sedang mempersiapkan sesuatu yang baru.
-            Sebuah perjalanan baru akan segera dimulai.
-            <br>
-            Sampai saatnya tiba, nikmati kehangatan Natal
-            bersama Tegal Cyber Team.
+        <p class="subtitle">
+            Kami sedang mempersiapkan sesuatu yang baru.<br>
+            Silakan kunjungi kembali nanti.
         </p>
 
-        <div class="divider">
-            <span>✧</span>
-        </div>
+        <section class="countdown-section" aria-label="Hitung Mundur Rilis">
+            <p class="countdown-heading">Hitung Mundur Rilis</p>
 
-        <p class="countdown-heading">
-            Menghitung Hari Menuju Sesuatu yang Baru
-        </p>
-
-        <div
-            class="countdown"
-            id="countdown"
-            role="timer"
-            aria-label="Hitung mundur menuju 10 Januari 2027"
-        >
-
-            <div class="time-unit">
-                <div class="time-card">
-                    <span class="time-number" id="days">00</span>
+            <div class="countdown-housing">
+                <div class="countdown-grid">
+                    <div class="countdown-unit">
+                        <div class="flip-card" data-unit="days" aria-live="off">
+                            <div class="flip-half flip-top"><span>00</span></div>
+                            <div class="flip-half flip-bottom"><span>00</span></div>
+                            <div class="flip-half flip-flap-top"><span>00</span></div>
+                            <div class="flip-half flip-flap-bottom"><span>00</span></div>
+                            <div class="flip-hinge" aria-hidden="true"></div>
+                        </div>
+                        <span class="unit-label">Days</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <div class="flip-card" data-unit="hours" aria-live="off">
+                            <div class="flip-half flip-top"><span>00</span></div>
+                            <div class="flip-half flip-bottom"><span>00</span></div>
+                            <div class="flip-half flip-flap-top"><span>00</span></div>
+                            <div class="flip-half flip-flap-bottom"><span>00</span></div>
+                            <div class="flip-hinge" aria-hidden="true"></div>
+                        </div>
+                        <span class="unit-label">Hours</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <div class="flip-card" data-unit="minutes" aria-live="off">
+                            <div class="flip-half flip-top"><span>00</span></div>
+                            <div class="flip-half flip-bottom"><span>00</span></div>
+                            <div class="flip-half flip-flap-top"><span>00</span></div>
+                            <div class="flip-half flip-flap-bottom"><span>00</span></div>
+                            <div class="flip-hinge" aria-hidden="true"></div>
+                        </div>
+                        <span class="unit-label">Minutes</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <div class="flip-card" data-unit="seconds" aria-live="off">
+                            <div class="flip-half flip-top"><span>00</span></div>
+                            <div class="flip-half flip-bottom"><span>00</span></div>
+                            <div class="flip-half flip-flap-top"><span>00</span></div>
+                            <div class="flip-half flip-flap-bottom"><span>00</span></div>
+                            <div class="flip-hinge" aria-hidden="true"></div>
+                        </div>
+                        <span class="unit-label">Seconds</span>
+                    </div>
                 </div>
-                <p class="time-label">Hari</p>
+                <span class="housing-shine" aria-hidden="true"></span>
             </div>
 
-            <div class="time-unit">
-                <div class="time-card">
-                    <span class="time-number" id="hours">00</span>
-                </div>
-                <p class="time-label">Jam</p>
+            <div class="countdown-complete" id="countdown-complete" role="status">
+                Peluncuran telah tiba — Selamat datang di Tegal Cyber Team.
             </div>
+        </section>
 
-            <div class="time-unit">
-                <div class="time-card">
-                    <span class="time-number" id="minutes">00</span>
-                </div>
-                <p class="time-label">Menit</p>
-            </div>
-
-            <div class="time-unit">
-                <div class="time-card">
-                    <span class="time-number" id="seconds">00</span>
-                </div>
-                <p class="time-label">Detik</p>
-            </div>
-
-        </div>
-
-        <div class="target-date">
-
-            <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-            >
-                <rect x="3" y="5" width="18" height="16" rx="2"/>
-                <path d="M16 3v4M8 3v4M3 11h18"/>
-            </svg>
-
-            <span>10 Januari 2027 · 00.00</span>
-
-        </div>
-
-        <div class="decoration" aria-hidden="true">
-            <span>✦</span>
-            <span>❄</span>
-            <span>✧</span>
-            <span>❄</span>
-            <span>✦</span>
-        </div>
-
-        <p class="footer">
-            Made with <strong>♥</strong> by Tegal Cyber Team
-        </p>
-
-        <div class="socials">
-
-            <a
-                href="https://t.me/PublicTCT"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Telegram Channel Tegal Cyber Team"
-            >
+        <nav class="socials" aria-label="Media Sosial">
+            <a href="https://t.me/PublicTCT" target="_blank" rel="noopener noreferrer">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M21.9 4.2 18.6 20c-.2 1.1-.9 1.3-1.8.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.5l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20.6 3c.9-.3 1.7.2 1.3 1.2z"/>
                 </svg>
-                Telegram Channel
+                <span>Telegram Channel</span>
             </a>
-
-            <a
-                href="https://www.tiktok.com/@sonicxtct"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="TikTok Tegal Cyber Team"
-            >
+            <a href="https://www.tiktok.com/@sonicxtct" target="_blank" rel="noopener noreferrer">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M19.6 6.2c-1.3-.8-2.2-2.2-2.4-3.7V2h-3.7v13.7a3.2 3.2 0 1 1-3.2-3.2c.3 0 .7 0 1 .1V8.8c-.3 0-.7-.1-1-.1a6.9 6.9 0 1 0 6.9 6.9V8.7c1.4 1 3 1.6 4.8 1.6V6.6c-.9 0-1.7-.2-2.4-.4z"/>
                 </svg>
-                TikTok
+                <span>TikTok</span>
             </a>
-
-        </div>
-
+        </nav>
     </main>
 
+    <!-- Grounded Winter Landscape with Layered Depth -->
+    <div class="landscape" aria-hidden="true">
+        <svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice">
+            <defs>
+                <radialGradient id="winGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#FFFBEB"/>
+                    <stop offset="100%" stop-color="#F6C87A"/>
+                </radialGradient>
+                <radialGradient id="lanternHalo" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.72"/>
+                    <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
+                </radialGradient>
+            </defs>
+
+            <g class="land-layer-back">
+                <path d="M0,185 Q300,145 600,175 T1200,165 L1200,300 L0,300 Z" fill="#151E35"/>
+
+                <g class="tree-sway" transform="translate(120, 0)">
+                    <rect x="-5" y="182" width="10" height="24" fill="#4A3222"/>
+                    <polygon points="0,92 -32,154 0,154" fill="#1B4332"/>
+                    <polygon points="0,92 32,154 0,154" fill="#133124"/>
+                    <polygon points="0,122 -38,184 0,184" fill="#1B4332"/>
+                    <polygon points="0,122 38,184 0,184" fill="#133124"/>
+                    <polygon points="0,92 -9,110 0,107 9,110" fill="#E2E8F0"/>
+                </g>
+
+                <g class="tree-sway" transform="translate(178, 0)">
+                    <rect x="-4" y="188" width="8" height="22" fill="#4A3222"/>
+                    <polygon points="0,118 -24,166 0,166" fill="#2D6A4F"/>
+                    <polygon points="0,118 24,166 0,166" fill="#1B4332"/>
+                    <polygon points="0,142 -28,190 0,190" fill="#2D6A4F"/>
+                    <polygon points="0,142 28,190 0,190" fill="#1B4332"/>
+                    <polygon points="0,118 -7,132 0,130 7,132" fill="#E2E8F0"/>
+                </g>
+
+                <g transform="translate(230, 140)">
+                    <circle class="chimney-smoke" cx="56" cy="-10" r="5" fill="#94A3B8"/>
+                    <rect x="50" y="0" width="11" height="22" fill="#475569"/>
+                    <polygon points="32,8 0,34 64,34" fill="#B22234"/>
+                    <polygon points="32,8 64,34 86,28 54,4" fill="#881927"/>
+                    <polygon points="32,5 -2,32 8,32 32,12 56,32 66,32" fill="#F1F5F9"/>
+                    <rect x="6" y="34" width="52" height="40" fill="#F1F5F9"/>
+                    <polygon points="58,34 82,28 82,66 58,74" fill="#CBD5E1"/>
+                    <rect x="26" y="49" width="12" height="25" rx="1" fill="#5C4033"/>
+                    <rect class="win-flicker" x="12" y="42" width="10" height="10" rx="1" fill="url(#winGlow)"/>
+                    <rect class="win-flicker" x="66" y="38" width="9" height="10" rx="1" fill="url(#winGlow)"/>
+                </g>
+
+                <g class="tree-sway" transform="translate(970, 0)">
+                    <rect x="-5" y="180" width="10" height="26" fill="#4A3222"/>
+                    <polygon points="0,98 -30,156 0,156" fill="#2D6A4F"/>
+                    <polygon points="0,98 30,156 0,156" fill="#1B4332"/>
+                    <polygon points="0,126 -35,184 0,184" fill="#2D6A4F"/>
+                    <polygon points="0,126 35,184 0,184" fill="#1B4332"/>
+                    <polygon points="0,98 -8,114 0,112 8,114" fill="#E2E8F0"/>
+                </g>
+
+                <g class="tree-sway" transform="translate(1045, 0)">
+                    <rect x="-5" y="176" width="10" height="30" fill="#4A3222"/>
+                    <polygon points="0,84 -32,148 0,148" fill="#1B4332"/>
+                    <polygon points="0,84 32,148 0,148" fill="#133124"/>
+                    <polygon points="0,116 -38,180 0,180" fill="#1B4332"/>
+                    <polygon points="0,116 38,180 0,180" fill="#133124"/>
+                    <polygon points="0,84 -9,102 0,99 9,102" fill="#E2E8F0"/>
+                </g>
+            </g>
+
+            <g class="land-layer-mid">
+                <path d="M0,212 Q350,190 700,214 T1200,204 L1200,300 L0,300 Z" fill="#22304F"/>
+                <path d="M0,212 Q350,190 700,214 T1200,204 L1200,209 Q950,218 700,218 Q350,194 0,216 Z" fill="#94A3B8" opacity="0.32"/>
+
+                <g transform="translate(865, 162)">
+                    <circle class="lantern-glow" cx="0" cy="6" r="24" fill="url(#lanternHalo)"/>
+                    <rect x="-2" y="12" width="4" height="64" fill="#334155"/>
+                    <rect x="-6" y="72" width="12" height="5" rx="1" fill="#1E293B"/>
+                    <polygon points="-7,10 7,10 5,0 -5,0" fill="#1E293B"/>
+                    <rect x="-4" y="10" width="8" height="10" rx="1" fill="#FDE68A"/>
+                </g>
+
+                <g transform="translate(912, 186)">
+                    <ellipse cx="16" cy="52" rx="15" ry="3.5" fill="#080D1A" opacity="0.28"/>
+                    <circle cx="16" cy="36" r="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+                    <circle cx="16" cy="18" r="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+                    <rect x="8" y="24" width="16" height="3.8" rx="1.8" fill="#B22234"/>
+                    <rect x="9" y="8" width="14" height="2.6" rx="1" fill="#1E293B"/>
+                    <rect x="11.5" y="1" width="9" height="7" fill="#1E293B"/>
+                    <circle cx="13.5" cy="16" r="1.2" fill="#0F172A"/>
+                    <circle cx="18.5" cy="16" r="1.2" fill="#0F172A"/>
+                    <polygon points="16,18 23,19.2 16,20.5" fill="#EA580C"/>
+                </g>
+            </g>
+
+            <g class="land-layer-front">
+                <path d="M0,248 Q300,234 600,248 T1200,240 L1200,300 L0,300 Z" fill="#E2E8F0"/>
+                <path d="M0,254 Q300,240 600,254 T1200,246 L1200,300 L0,300 Z" fill="#F8FAFC"/>
+            </g>
+        </svg>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/motion@10.18.0/dist/motion.min.js"></script>
+
     <script>
-        /*
-         * COUNTDOWN
-         * Target: 10 Januari 2027, pukul 00.00.
-         * Mengikuti zona waktu lokal pengunjung.
-         */
+        (function () {
+            "use strict";
 
-        const targetDate = new Date(2027, 0, 10, 0, 0, 0).getTime();
+            const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            const hasGSAP = typeof window.gsap !== "undefined";
+            const hasMotion = typeof window.Motion !== "undefined" && typeof window.Motion.animate === "function";
 
-        const countdownElements = {
-            days: document.getElementById("days"),
-            hours: document.getElementById("hours"),
-            minutes: document.getElementById("minutes"),
-            seconds: document.getElementById("seconds")
-        };
-
-        const countdownContainer = document.getElementById("countdown");
-
-        let previousValues = {};
-
-        function formatNumber(number) {
-            return String(number).padStart(2, "0");
-        }
-
-        function updateNumber(element, key, value) {
-            const formattedValue = formatNumber(value);
-
-            if (previousValues[key] === formattedValue) {
-                return;
+            /* Split PV Title & Hero Title into words */
+            function splitWords(selector, wrapperClass, innerClass) {
+                const el = document.querySelector(selector);
+                if (!el) return [];
+                const words = el.textContent.trim().split(/\s+/).filter(Boolean);
+                el.innerHTML = words.map(w => '<span class="' + wrapperClass + '"><span class="' + innerClass + '">' + w + '</span></span>').join(" ");
+                return Array.prototype.slice.call(el.querySelectorAll("." + innerClass));
             }
 
-            previousValues[key] = formattedValue;
+            const pvWordInners = splitWords(".christmas-title", "pv-word", "pv-word-inner");
+            const wordInners = splitWords(".hero-title", "word", "word-inner");
 
-            element.textContent = formattedValue;
+            /* Opening Christmas PV Reveal & Exit Transition */
+            const christmasModal = document.getElementById("christmas-modal");
+            const closeModalBtn = document.getElementById("close-christmas-modal");
 
-            element.classList.remove("flip");
+            if (christmasModal && closeModalBtn) {
+                if (hasGSAP && !prefersReducedMotion) {
+                    const pvTl = gsap.timeline({ defaults: { ease: "power3.out" }, delay: 0.08 });
+                    pvTl.from(".christmas-card", { scale: 0.92, autoAlpha: 0, duration: 0.6 })
+                        .to(".christmas-ornament path, .christmas-ornament circle", {
+                            strokeDashoffset: 0, duration: 1.0, stagger: 0.15, ease: "power2.inOut"
+                        }, "-=0.35")
+                        .from(".christmas-kicker", { y: 10, autoAlpha: 0, duration: 0.45 }, "-=0.6")
+                        .from(pvWordInners, { yPercent: 115, duration: 0.75, stagger: 0.08, ease: "power4.out" }, "-=0.4")
+                        .from(".christmas-message", { y: 12, autoAlpha: 0, duration: 0.55 }, "-=0.45")
+                        .from(".christmas-btn", { y: 12, scale: 0.92, autoAlpha: 0, duration: 0.5, ease: "back.out(1.7)" }, "-=0.35")
+                        .fromTo(".card-sweep", { xPercent: -100 }, { xPercent: 320, duration: 1.3, ease: "power2.inOut" }, "-=0.2");
+                }
 
-            // Restart animasi ketika angka berubah.
-            void element.offsetWidth;
+                function dismissChristmasModal() {
+                    if (christmasModal.classList.contains("is-hidden")) return;
+                    christmasModal.classList.add("is-hidden");
+                    if (hasGSAP && !prefersReducedMotion) {
+                        gsap.to(".christmas-card", { scale: 1.04, y: -12, autoAlpha: 0, duration: 0.42, ease: "power2.in" });
+                        gsap.to(christmasModal, {
+                            autoAlpha: 0, duration: 0.55, delay: 0.12, ease: "power2.out",
+                            onComplete: function () { christmasModal.style.display = "none"; }
+                        });
+                        triggerGoldenBurst();
+                    } else {
+                        christmasModal.style.display = "none";
+                    }
+                    playMainEntrance();
+                }
 
-            element.classList.add("flip");
-        }
-
-        function updateCountdown() {
-            const now = Date.now();
-            const difference = targetDate - now;
-
-            if (difference <= 0) {
-                countdownContainer.innerHTML = `
-                    <div style="
-                        grid-column: 1 / -1;
-                        padding: 25px 15px;
-                        border: 1px solid rgba(233, 199, 123, .2);
-                        border-radius: 12px;
-                        background: rgba(255, 255, 255, .035);
-                        color: #e9c77b;
-                        font-family: 'Playfair Display', serif;
-                        font-size: 22px;
-                    ">
-                        The moment has arrived.
-                    </div>
-                `;
-
-                return;
+                closeModalBtn.addEventListener("click", dismissChristmasModal);
+                christmasModal.addEventListener("click", function (e) {
+                    if (e.target === christmasModal) dismissChristmasModal();
+                });
             }
 
-            const days = Math.floor(
-                difference / (1000 * 60 * 60 * 24)
-            );
+            /* Golden Anime Starlight Burst on Entrance */
+            function triggerGoldenBurst() {
+                if (!hasGSAP || prefersReducedMotion) return;
+                const trailLayer = document.querySelector(".sky-trail");
+                if (!trailLayer) return;
+                const cx = window.innerWidth / 2;
+                const cy = window.innerHeight / 2;
+                for (let i = 0; i < 24; i++) {
+                    const dot = document.createElement("div");
+                    dot.className = "sky-trail-dot";
+                    const size = (3 + Math.random() * 4.5).toFixed(1) + "px";
+                    dot.style.width = size;
+                    dot.style.height = size;
+                    dot.style.left = cx + "px";
+                    dot.style.top = cy + "px";
+                    trailLayer.appendChild(dot);
 
-            const hours = Math.floor(
-                (difference / (1000 * 60 * 60)) % 24
-            );
+                    const angle = Math.random() * Math.PI * 2;
+                    const dist = 80 + Math.random() * 220;
+                    gsap.fromTo(dot,
+                        { scale: 0, opacity: 1 },
+                        {
+                            x: Math.cos(angle) * dist,
+                            y: Math.sin(angle) * dist - 30,
+                            scale: 1.3, opacity: 0,
+                            duration: 0.9 + Math.random() * 0.6,
+                            ease: "power3.out",
+                            onComplete: function () { dot.remove(); }
+                        }
+                    );
+                }
+            }
 
-            const minutes = Math.floor(
-                (difference / (1000 * 60)) % 60
-            );
+            /* Build Twinkling Stars + Anime Glints */
+            (function buildStars() {
+                const starsEl = document.querySelector(".sky-stars");
+                if (!starsEl) return;
+                const count = window.innerWidth < 640 ? 28 : 48;
+                for (let i = 0; i < count; i++) {
+                    const star = document.createElement("span");
+                    if (Math.random() > 0.85) star.classList.add("anime-glint");
+                    star.style.left = (Math.random() * 100) + "%";
+                    star.style.top = (Math.random() * 72) + "%";
+                    star.style.animationDelay = (Math.random() * 3.5).toFixed(2) + "s";
+                    star.style.animationDuration = (2.2 + Math.random() * 2.8).toFixed(2) + "s";
+                    starsEl.appendChild(star);
+                }
+            })();
 
-            const seconds = Math.floor(
-                (difference / 1000) % 60
-            );
+            /* Periodic Anime Shooting Star */
+            if (hasGSAP && !prefersReducedMotion) {
+                const shooter = document.querySelector(".shooting-star");
+                function launchShootingStar() {
+                    if (!shooter) return;
+                    const startX = window.innerWidth * (0.2 + Math.random() * 0.55);
+                    const startY = 20 + Math.random() * 90;
+                    gsap.fromTo(shooter,
+                        { x: startX, y: startY, rotation: 24, opacity: 0, scaleX: 0.4 },
+                        {
+                            x: startX + 260, y: startY + 115, opacity: 1, scaleX: 1.15,
+                            duration: 0.75, ease: "power2.out",
+                            onComplete: function () {
+                                gsap.to(shooter, { opacity: 0, duration: 0.25 });
+                            }
+                        }
+                    );
+                }
+                setInterval(launchShootingStar, 5500);
+            }
 
-            updateNumber(countdownElements.days, "days", days);
-            updateNumber(countdownElements.hours, "hours", hours);
-            updateNumber(countdownElements.minutes, "minutes", minutes);
-            updateNumber(countdownElements.seconds, "seconds", seconds);
-        }
+            /* Ambient Sky & Light Beam Motion */
+            const flight = document.querySelector(".sky-flight");
+            const flightBob = document.querySelector(".sky-flight-bob");
 
-        updateCountdown();
+            if (hasGSAP && flight && flightBob) {
+                if (prefersReducedMotion) {
+                    gsap.set(flight, { x: window.innerWidth * 0.25, y: 12, rotation: 0 });
+                } else {
+                    gsap.to(flightBob, { y: -3.5, duration: 1.4, repeat: -1, yoyo: true, ease: "sine.inOut" });
+                    const endX = window.innerWidth + 420;
+                    gsap.timeline({ repeat: -1, repeatDelay: 1.2, defaults: { ease: "none" } })
+                        .set(flight, { x: -380, y: 18, rotation: -3 })
+                        .to(flight, { x: endX, y: 8, rotation: 2, duration: 17 });
 
-        setInterval(updateCountdown, 1000);
+                    gsap.to(".sky-moon", { y: 6, duration: 7, repeat: -1, yoyo: true, ease: "sine.inOut" });
+                    gsap.to(".light-beam", { opacity: 0.55, rotation: -18, duration: 8, repeat: -1, yoyo: true, ease: "sine.inOut" });
+                    gsap.to(".aurora-blob.a", { x: 65, y: -35, duration: 16, repeat: -1, yoyo: true, ease: "sine.inOut" });
+                    gsap.to(".aurora-blob.b", { x: -55, y: 45, duration: 20, repeat: -1, yoyo: true, ease: "sine.inOut" });
+                }
 
-
-        /*
-         * SNOW PARTICLES
-         * Canvas-based snowfall with responsive particle count.
-         */
-
-        const canvas = document.getElementById("snow");
-        const ctx = canvas.getContext("2d");
-
-        const prefersReducedMotion = window.matchMedia(
-            "(prefers-reduced-motion: reduce)"
-        ).matches;
-
-        let width = 0;
-        let height = 0;
-        let snowflakes = [];
-
-        const snowColors = [
-            "rgba(255,255,255,.85)",
-            "rgba(222,239,255,.7)",
-            "rgba(233,199,123,.4)"
-        ];
-
-        function resizeCanvas() {
-            const dpr = Math.min(window.devicePixelRatio || 1, 2);
-
-            width = window.innerWidth;
-            height = window.innerHeight;
-
-            canvas.width = width * dpr;
-            canvas.height = height * dpr;
-
-            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-            const particleCount = Math.min(
-                100,
-                Math.floor(width / 10)
-            );
-
-            snowflakes = Array.from(
-                { length: particleCount },
-                () => createSnowflake(true)
-            );
-        }
-
-        function createSnowflake(randomY = false) {
-            return {
-                x: Math.random() * width,
-                y: randomY
-                    ? Math.random() * height
-                    : -10,
-
-                radius: Math.random() * 2.2 + .5,
-
-                speed: Math.random() * .7 + .3,
-
-                drift: Math.random() * .5 - .25,
-
-                opacity: Math.random() * .6 + .25,
-
-                color: snowColors[
-                    Math.floor(Math.random() * snowColors.length)
-                ]
-            };
-        }
-
-        function drawSnow() {
-            ctx.clearRect(0, 0, width, height);
-
-            snowflakes.forEach((flake) => {
-                ctx.beginPath();
-
-                ctx.arc(
-                    flake.x,
-                    flake.y,
-                    flake.radius,
-                    0,
-                    Math.PI * 2
-                );
-
-                ctx.fillStyle = flake.color;
-                ctx.globalAlpha = flake.opacity;
-                ctx.fill();
-
-                ctx.globalAlpha = 1;
+                const trailLayer = document.querySelector(".sky-trail");
+                if (trailLayer && !prefersReducedMotion) {
+                    setInterval(function () {
+                        const rect = flight.getBoundingClientRect();
+                        if (rect.right < 0 || rect.left > window.innerWidth) return;
+                        const dot = document.createElement("div");
+                        dot.className = "sky-trail-dot";
+                        dot.style.left = (rect.left + rect.width * 0.08) + "px";
+                        dot.style.top = (rect.top + rect.height * 0.72) + "px";
+                        dot.style.width = dot.style.height = (2.5 + Math.random() * 2.5).toFixed(1) + "px";
+                        trailLayer.appendChild(dot);
+                        gsap.fromTo(dot,
+                            { scale: 1, opacity: 0.8, x: 0, y: 0 },
+                            {
+                                scale: 0.2, opacity: 0, x: -22 - Math.random() * 20, y: 4 + Math.random() * 12,
+                                duration: 0.85, ease: "power2.out", onComplete: function () { dot.remove(); }
+                            }
+                        );
+                    }, 95);
+                }
 
                 if (!prefersReducedMotion) {
-                    flake.y += flake.speed;
-                    flake.x += flake.drift;
+                    const skyStageX = gsap.quickTo(".sky-stage", "x", { duration: 1.8, ease: "power3.out" });
+                    const landBackX = gsap.quickTo(".land-layer-back", "x", { duration: 1.8, ease: "power3.out" });
+                    const landMidX = gsap.quickTo(".land-layer-mid", "x", { duration: 1.5, ease: "power3.out" });
+                    const landFrontX = gsap.quickTo(".land-layer-front", "x", { duration: 1.2, ease: "power3.out" });
+                    const auroraX = gsap.quickTo(".aurora", "x", { duration: 2.0, ease: "power3.out" });
 
-                    if (flake.y > height + 10) {
-                        Object.assign(flake, createSnowflake());
-                    }
+                    window.addEventListener("pointermove", function (e) {
+                        if (e.pointerType && e.pointerType !== "mouse") return;
+                        const nx = (e.clientX / window.innerWidth - 0.5) * 2;
+                        skyStageX(nx * 7);
+                        landBackX(nx * -5);
+                        landMidX(nx * -10);
+                        landFrontX(nx * -15);
+                        auroraX(nx * 12);
+                    }, { passive: true });
+                }
+            }
 
-                    if (flake.x > width + 10) {
-                        flake.x = -10;
-                    }
+            /* Staggered Anime Motion Graphics Entrance */
+            let entrancePlayed = false;
+            function playMainEntrance() {
+                if (entrancePlayed || !hasGSAP || prefersReducedMotion) return;
+                entrancePlayed = true;
 
-                    if (flake.x < -10) {
-                        flake.x = width + 10;
+                const tl = gsap.timeline({ defaults: { ease: "power4.out" }, delay: 0.08 });
+
+                tl.from(".land-layer-back", { y: 36, autoAlpha: 0, duration: 0.9 }, 0)
+                    .from(".land-layer-mid", { y: 42, autoAlpha: 0, duration: 0.9 }, 0.1)
+                    .from(".land-layer-front", { y: 30, autoAlpha: 0, duration: 0.85 }, 0.18)
+                    .from(".brand-badge", { y: -16, autoAlpha: 0, scale: 0.9, duration: 0.65, ease: "back.out(1.8)" }, 0.15)
+                    .from(".logo-wrapper", { scale: 0.6, rotation: -12, autoAlpha: 0, duration: 0.9 }, 0.25)
+                    .from(wordInners, {
+                        yPercent: 120, rotationX: -35, transformPerspective: 620, transformOrigin: "50% 100%",
+                        duration: 0.95, stagger: 0.07
+                    }, 0.35)
+                    .from(".subtitle", { y: 16, autoAlpha: 0, duration: 0.7 }, 0.55)
+                    .from(".countdown-heading", { y: 10, autoAlpha: 0, duration: 0.5 }, 0.65)
+                    .from(".countdown-housing", { y: 32, scale: 0.92, autoAlpha: 0, duration: 1.0, ease: "elastic.out(1, 0.75)" }, 0.72)
+                    .from(".countdown-unit", {
+                        y: 20, rotationX: -65, transformPerspective: 800, transformOrigin: "50% 100%",
+                        autoAlpha: 0, duration: 0.8, stagger: 0.08
+                    }, 0.8)
+                    .from(".socials a", { y: 14, autoAlpha: 0, duration: 0.6, stagger: 0.08, clearProps: "transform" }, 0.95)
+                    .fromTo(".housing-shine",
+                        { xPercent: -180 },
+                        { xPercent: 420, duration: 1.25, ease: "power2.inOut", clearProps: "transform" },
+                        1.15
+                    );
+            }
+
+            if (hasGSAP && !prefersReducedMotion) {
+                gsap.to(".brand-badge-dot", { scale: 1.55, opacity: 0.45, duration: 1.2, repeat: -1, yoyo: true, ease: "sine.inOut" });
+                gsap.to(".countdown-housing", { y: -3, duration: 3.6, repeat: -1, yoyo: true, ease: "sine.inOut", delay: 2.2 });
+                gsap.to(".logo-ring", { rotation: 360, duration: 24, repeat: -1, ease: "none" });
+                gsap.to(".logo-ring-outer", { rotation: -360, duration: 38, repeat: -1, ease: "none" });
+            }
+
+            /* Motion One Spring Hover */
+            if (hasMotion && !prefersReducedMotion) {
+                const springEase = (typeof window.Motion.spring === "function")
+                    ? window.Motion.spring({ stiffness: 420, damping: 22 })
+                    : "ease-out";
+
+                function springTo(el, props) {
+                    try {
+                        window.Motion.animate(el, props, { easing: springEase });
+                    } catch (err) {
+                        if (hasGSAP) gsap.to(el, Object.assign({ duration: 0.3, ease: "power2.out", overwrite: "auto" }, props));
                     }
+                }
+
+                document.querySelectorAll(".socials a").forEach(function (el) {
+                    el.addEventListener("pointerenter", function (e) { if (!e.pointerType || e.pointerType === "mouse") springTo(el, { y: -3, scale: 1.03 }); });
+                    el.addEventListener("pointerleave", function (e) { if (!e.pointerType || e.pointerType === "mouse") springTo(el, { y: 0, scale: 1 }); });
+                    el.addEventListener("pointerdown", function () { springTo(el, { scale: 0.96 }); });
+                    el.addEventListener("pointerup", function (e) { if (!e.pointerType || e.pointerType === "mouse") springTo(el, { y: -3, scale: 1.03 }); });
+                    el.addEventListener("focus", function () { springTo(el, { y: -3, scale: 1.03 }); });
+                    el.addEventListener("blur", function () { springTo(el, { y: 0, scale: 1 }); });
+                });
+            }
+
+            /* Countdown */
+            const TARGET_TIMESTAMP = new Date("2027-01-10T00:00:00+07:00").getTime();
+            const units = ["days", "hours", "minutes", "seconds"];
+            const cards = {};
+            const currentValues = {};
+
+            units.forEach(function (unit) {
+                const el = document.querySelector('.flip-card[data-unit="' + unit + '"]');
+                if (el) {
+                    cards[unit] = {
+                        root: el,
+                        top: el.querySelector(".flip-top span"),
+                        bottom: el.querySelector(".flip-bottom span"),
+                        flapTop: el.querySelector(".flip-flap-top span"),
+                        flapBottom: el.querySelector(".flip-flap-bottom span"),
+                        timer: null
+                    };
+                    currentValues[unit] = null;
                 }
             });
 
-            if (!prefersReducedMotion) {
-                requestAnimationFrame(drawSnow);
+            const completeEl = document.getElementById("countdown-complete");
+            const formatValue = v => String(Math.max(0, v)).padStart(2, "0");
+
+            function setCardStatic(card, valueStr) {
+                card.top.textContent = valueStr;
+                card.bottom.textContent = valueStr;
+                card.flapTop.textContent = valueStr;
+                card.flapBottom.textContent = valueStr;
             }
-        }
 
-        resizeCanvas();
-        drawSnow();
+            function flipCardTo(unit, nextValueStr) {
+                const card = cards[unit];
+                if (!card) return;
+                const prevValueStr = currentValues[unit];
+                if (prevValueStr === nextValueStr) return;
+                if (prevValueStr === null || prefersReducedMotion) {
+                    setCardStatic(card, nextValueStr);
+                    currentValues[unit] = nextValueStr;
+                    return;
+                }
+                if (card.timer) {
+                    clearTimeout(card.timer);
+                    card.root.classList.remove("is-flipping");
+                    void card.root.offsetWidth;
+                }
+                card.top.textContent = nextValueStr;
+                card.bottom.textContent = prevValueStr;
+                card.flapTop.textContent = prevValueStr;
+                card.flapBottom.textContent = nextValueStr;
+                card.root.classList.add("is-flipping");
+                currentValues[unit] = nextValueStr;
 
-        window.addEventListener("resize", resizeCanvas);
+                if (hasGSAP) {
+                    gsap.killTweensOf(card.root);
+                    gsap.fromTo(card.root, { scale: 1 }, {
+                        scale: 1.03, duration: 0.12, ease: "power2.out",
+                        onComplete: function () {
+                            gsap.to(card.root, { scale: 1, duration: 0.4, ease: "elastic.out(1, 0.5)" });
+                        }
+                    });
+                }
+
+                card.timer = setTimeout(function () {
+                    card.bottom.textContent = nextValueStr;
+                    card.flapTop.textContent = nextValueStr;
+                    card.root.classList.remove("is-flipping");
+                    card.timer = null;
+                }, 440);
+            }
+
+            function updateCountdown() {
+                const diff = TARGET_TIMESTAMP - Date.now();
+                if (diff <= 0) {
+                    units.forEach(u => flipCardTo(u, "00"));
+                    if (completeEl) completeEl.classList.add("is-visible");
+                    return false;
+                }
+                const ts = Math.floor(diff / 1000);
+                flipCardTo("days", formatValue(Math.floor(ts / 86400)));
+                flipCardTo("hours", formatValue(Math.floor((ts % 86400) / 3600)));
+                flipCardTo("minutes", formatValue(Math.floor((ts % 3600) / 60)));
+                flipCardTo("seconds", formatValue(ts % 60));
+                return true;
+            }
+
+            function scheduleNextTick() {
+                const active = updateCountdown();
+                if (!active) return;
+                const delay = 1000 - (Date.now() % 1000);
+                setTimeout(scheduleNextTick, delay);
+            }
+            scheduleNextTick();
+
+            /* Multi-depth Anime Snowfall */
+            const canvas = document.getElementById("snow-canvas");
+            if (canvas && !prefersReducedMotion) {
+                const ctx = canvas.getContext("2d");
+                if (ctx) {
+                    let width = 0, height = 0, flakes = [], frame = 0;
+                    const FLAKE_COUNT = window.innerWidth < 640 ? 50 : 85;
+
+                    function resizeCanvas() {
+                        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                        width = window.innerWidth;
+                        height = window.innerHeight;
+                        canvas.width = width * dpr;
+                        canvas.height = height * dpr;
+                        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                    }
+
+                    function createFlakes() {
+                        flakes = Array.from({ length: FLAKE_COUNT }, function (_, idx) {
+                            const depth = Math.random();
+                            return {
+                                x: Math.random() * width,
+                                y: Math.random() * height,
+                                r: 1.2 + depth * 2.8,
+                                vy: 0.45 + depth * 0.95,
+                                vx: (Math.random() - 0.5) * 0.4,
+                                swayPhase: Math.random() * Math.PI * 2,
+                                alpha: 0.35 + depth * 0.5,
+                                rot: Math.random() * Math.PI * 2,
+                                rotSpeed: (Math.random() - 0.5) * 0.012,
+                                isCrystal: idx % 6 === 0
+                            };
+                        });
+                    }
+
+                    function drawCrystal(x, y, size, alpha, rot) {
+                        ctx.save();
+                        ctx.translate(x, y);
+                        ctx.rotate(rot || 0);
+                        ctx.strokeStyle = "rgba(248, 250, 252, " + alpha + ")";
+                        ctx.lineWidth = 1.1;
+                        for (let a = 0; a < 3; a++) {
+                            ctx.rotate(Math.PI / 3);
+                            ctx.beginPath();
+                            ctx.moveTo(-size, 0);
+                            ctx.lineTo(size, 0);
+                            ctx.stroke();
+                        }
+                        ctx.restore();
+                    }
+
+                    function drawSnow() {
+                        frame += 1;
+                        const wind = Math.sin(frame * 0.006) * 0.32 + Math.sin(frame * 0.0021) * 0.22;
+                        ctx.clearRect(0, 0, width, height);
+
+                        for (let i = 0; i < flakes.length; i++) {
+                            const f = flakes[i];
+                            f.swayPhase += 0.015;
+                            f.y += f.vy;
+                            f.x += f.vx + wind * (f.r * 0.35) + Math.sin(f.swayPhase) * 0.25;
+                            f.rot += f.rotSpeed;
+                            if (f.y > height + 8) { f.y = -8; f.x = Math.random() * width; }
+                            if (f.x > width + 8) f.x = -8;
+                            if (f.x < -8) f.x = width + 8;
+                            if (f.isCrystal) {
+                                drawCrystal(f.x, f.y, f.r + 1.6, f.alpha, f.rot);
+                            } else {
+                                ctx.beginPath();
+                                ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                                ctx.fillStyle = "rgba(255, 255, 255, " + f.alpha + ")";
+                                ctx.fill();
+                            }
+                        }
+                        requestAnimationFrame(drawSnow);
+                    }
+
+                    resizeCanvas();
+                    createFlakes();
+                    requestAnimationFrame(drawSnow);
+                    window.addEventListener("resize", resizeCanvas, { passive: true });
+                }
+            }
+        })();
     </script>
-
 </body>
 </html>
