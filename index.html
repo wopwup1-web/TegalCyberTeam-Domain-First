@@ -1132,5 +1132,25 @@
             }
         })();
     </script>
+    <audio id="bgMusic" loop preload="auto">
+  <source src="background.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  const music = document.getElementById("bgMusic");
+  music.volume = 0.25;
+
+  // Coba putar otomatis
+  music.play().catch(() => {
+    // Browser mungkin memblokir autoplay.
+    // Putar setelah interaksi pertama.
+    const startMusic = () => {
+      music.play().catch(() => {});
+      document.removeEventListener("pointerdown", startMusic);
+    };
+
+    document.addEventListener("pointerdown", startMusic);
+  });
+</script>
 </body>
 </html>
