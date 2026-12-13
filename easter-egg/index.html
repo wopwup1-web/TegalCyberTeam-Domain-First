@@ -1,0 +1,479 @@
+<body background="black">
+  <h1>Easter Egg Tukang Coli pake balsem</h1>
+
+  <img src="https://www.tegalcyberteam.com/WhatsApp%20Image%202026-12-13%20at%2011.06.37.jpeg">
+  <br>
+  <span>
+    Nama: Iqbal Muzaki
+    Nama Pasangan: Putri Rahma Dayati
+    Umur: 24
+    Sosmed: IG: @_iqbllmzky TikTok: @iqbalhux8lx
+    Sosmed Pasangan: IG: @ptri08117
+    
+  </span>
+
+  
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>Forums Jual Beli Musang Tegal Cyber Team</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #090909;
+  --surface: #121212;
+  --border: #252525;
+  --text: #f4f4f4;
+  --muted: #858585;
+  --accent: #c7ff75;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1050px, 90%);
+  margin: auto;
+}
+
+nav {
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-family: 'Space Grotesk';
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.logo span { color: var(--accent); }
+
+.nav-status {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: var(--accent);
+  border-radius: 50%;
+  margin-right: 7px;
+}
+
+.hero {
+  padding: 65px 0 75px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family: 'Space Grotesk';
+  font-size: clamp(38px, 7vw, 76px);
+  line-height: 1.02;
+  letter-spacing: -4px;
+  max-width: 800px;
+}
+
+h1 span {
+  color: #777;
+}
+
+.hero-desc {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 20px;
+  max-width: 450px;
+  line-height: 1.8;
+}
+
+.cover {
+  margin-top: 40px;
+  width: 100%;
+  height: 460px;
+  background: #171717;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .6s;
+}
+
+.cover:hover img {
+  transform: scale(1.025);
+}
+
+.cover-label {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: #090909bb;
+  padding: 10px 15px;
+  font-size: 11px;
+  border: 1px solid #ffffff25;
+  border-radius: 5px;
+  backdrop-filter: blur(10px);
+}
+
+.section {
+  padding: 55px 0;
+  border-top: 1px solid var(--border);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.section-heading h2 {
+  font-family: 'Space Grotesk';
+  font-size: 25px;
+  letter-spacing: -1px;
+}
+
+.section-heading p {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.profile-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 22px;
+  transition: .25s;
+}
+
+.profile-card:hover {
+  border-color: #555;
+  transform: translateY(-3px);
+}
+
+.profile-card small {
+  color: var(--muted);
+  font-size: 11px;
+  display: block;
+  margin-bottom: 9px;
+}
+
+.profile-card strong {
+  font-size: 15px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.album {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.photo {
+  position: relative;
+  border-radius: 7px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  aspect-ratio: 4/3;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.photo:hover img {
+  transform: scale(1.05);
+  opacity: .8;
+}
+
+.photo-label {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  font-size: 11px;
+  background: #0009;
+  padding: 8px 12px;
+  border-radius: 4px;
+  backdrop-filter: blur(8px);
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.socials a {
+  border: 1px solid var(--border);
+  padding: 11px 16px;
+  border-radius: 5px;
+  font-size: 12px;
+  color: #ccc;
+  transition: .2s;
+}
+
+.socials a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 25px 0;
+  color: var(--muted);
+  font-size: 11px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: .7s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: #000e;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  backdrop-filter: blur(12px);
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 95%;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 5px;
+  animation: zoom .25s ease;
+}
+
+.close {
+  position: absolute;
+  right: 25px;
+  top: 20px;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+@keyframes zoom {
+  from {transform: scale(.94); opacity: 0}
+  to {transform: scale(1); opacity: 1}
+}
+
+@media(max-width:600px) {
+  .hero {padding: 45px 0}
+  h1 {letter-spacing: -2px}
+  .cover {height: 300px}
+  .profile-grid {grid-template-columns: 1fr}
+  .album {gap: 9px}
+  .section {padding: 40px 0}
+  footer {flex-direction: column}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+  <div class="logo">TCT<span>.</span>JB MUSANG</div>
+  <div class="nav-status">
+    <span class="status-dot"></span> JUAL MUSANG
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">✳ Special Collection / 001</div>
+
+  <h1>Easter Egg <span>Musang</span></h1>
+
+  <p class="hero-desc">
+    Tempat Jual Beli musang termurah
+  </p>
+
+  <div class="cover">
+    <img
+      src="https://www.tegalcyberteam.com/WhatsApp%20Image%202026-12-13%20at%2011.06.37.jpeg"
+      alt="Cover"
+    >
+    <div class="cover-label">Musang — 001</div>
+  </div>
+</header>
+
+<section class="section reveal">
+  <div class="section-heading">
+    <h2>Profile Information</h2>
+    <p>01 / DETAILS</p>
+  </div>
+
+  <div class="profile-grid">
+    <div class="profile-card">
+      <small>Nama</small>
+      <strong>Iqbal Muzaki</strong>
+    </div>
+
+    <div class="profile-card">
+      <small>Nama Pasangan</small>
+      <strong>Putri Rahma Dayati</strong>
+    </div>
+
+    <div class="profile-card">
+      <small>Umur</small>
+      <strong>24 Tahun</strong>
+    </div>
+
+    <div class="profile-card">
+      <small>Status</small>
+      <strong>Personal Collection</strong>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="section-heading">
+    <h2>Photo Album</h2>
+    <p>02 / GALLERY</p>
+  </div>
+
+  <div class="album">
+    <div class="photo" onclick="openImage(this)">
+      <img src="foto-2.jpg" alt="Album photo 1">
+      <div class="photo-label">Photo — 01</div>
+    </div>
+
+    <div class="photo" onclick="openImage(this)">
+      <img src="foto-3.jpg" alt="Album photo 2">
+      <div class="photo-label">Photo — 02</div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="section-heading">
+    <h2>Social Media</h2>
+    <p>03 / CONNECTIONS</p>
+  </div>
+
+  <p style="font-size:13px;color:#888">Iqbal Muzaki</p>
+  <div class="socials">
+    <a href="https://instagram.com/_iqbllmzky" target="_blank">Instagram ↗</a>
+    <a href="https://tiktok.com/@iqbalhux8lx" target="_blank">TikTok ↗</a>
+  </div>
+
+  <p style="font-size:13px;color:#888;margin-top:25px">Putri Rahma Dayati</p>
+  <div class="socials">
+    <a href="https://instagram.com/ptri08117" target="_blank">Instagram ↗</a>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 TCT JUAL BELI MUSANG</span>
+</footer>
+
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeImage()">
+  <button class="close" aria-label="Close">&times;</button>
+  <img id="lightboxImage" src="" alt="Preview">
+</div>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(el => {
+  observer.observe(el);
+});
+
+function openImage(element) {
+  const image = element.querySelector('img');
+  document.getElementById('lightboxImage').src = image.src;
+  document.getElementById('lightbox').classList.add('active');
+}
+
+function closeImage() {
+  document.getElementById('lightbox').classList.remove('active');
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeImage();
+});
+</script>
+
+</body>
+</html>
